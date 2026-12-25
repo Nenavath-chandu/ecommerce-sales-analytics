@@ -1,0 +1,551 @@
+product_id,product_name,category,units,item_sales,gross_profit,margin_pct,delivered_orders
+PROD10392,Gandhi-Lanka Ultra Storage & Container,Home & Kitchen,8948,65816297.7,13559798.74,20.6,3795
+PROD10231,Setty Essential Formal Shoe,Footwear,6639,31616299.15,10152279.37,32.11,2838
+PROD10403,Chanda Deluxe Winter Wear,Fashion,14178,25042678.85,8131160.45,32.47,5946
+PROD10031,Shah Basic Handbag,Bags,8915,24461403.75,7126275.4,29.13,3740
+PROD10051,Ramakrishnan Advanced Winter Wear,Fashion,4170,17053942.15,6115698.55,35.86,1833
+PROD10246,"Chaudhry, Advanced Smartwatche",Electronics,7372,423414515.75,5659272.989999999,1.34,3107
+PROD10488,Kar-Issac Premium Kids Wear,Fashion,7944,13826460.3,4350380.46,31.46,3375
+PROD10435,"Boase, Ultra Air Conditioner",Appliances,1265,52509930.45,3905025.1999999997,7.44,553
+PROD10341,"Solanki, Basic Winter Wear",Fashion,11704,12300158.2,3878779.08,31.53,4957
+PROD10481,"Dash, Deluxe Sandals & Flip Flop",Footwear,2077,9125963.0,2563494.57,28.09,900
+PROD10236,Shanker-Dhar Signature Headphone,Electronics,7078,46009139.7,2460470.66,5.35,3002
+PROD10527,Behl-Chanda Compact Camera,Electronics,2234,32008115.2,2271720.98,7.1,956
+PROD10333,"More, Premium Fans & Cooler",Appliances,2059,38114664.9,2249726.3200000003,5.9,888
+PROD10411,"Baral, Classic Air Conditioner",Appliances,1001,20070365.25,2160453.23,10.76,431
+PROD10380,"Yadav, Essential Storage",Furniture,1117,37621053.45,2135650.12,5.68,494
+PROD10304,Chander Basic Haircare,Beauty,3128,8036666.4,2013483.44,25.05,1345
+PROD10510,"Iyer, Deluxe Supplement",Health & Wellness,7189,7226347.0,1818924.98,25.17,3062
+PROD10367,Apte-Contractor Ultra Men's Topwear,Fashion,5394,5373372.9,1789976.8800000001,33.31,2292
+PROD10526,Gupta-Chandra Ultra Living Room,Furniture,1155,13007733.0,1664512.65,12.8,500
+PROD10133,Memon Compact Electronic Instrument,Musical Instruments,1168,12448645.5,1658147.58,13.32,491
+PROD10458,Behl-Chanda Ultra Women's Western Wear,Fashion,1015,4332205.9,1619628.55,37.39,433
+PROD10153,"Nagy, Smart Speaker",Electronics,1933,19969804.8,1602245.5,8.02,849
+PROD10332,"Dugar, Classic Office Furniture",Furniture,501,16176022.25,1555499.5699999998,9.62,228
+PROD10483,Boase-Narayanan Essential Cycling,Sports,793,6364224.0,1531515.47,24.06,344
+PROD10177,"Murthy, Everyday Dinnerware",Home & Kitchen,1361,7538713.5,1377983.68,18.28,616
+PROD10036,Goda Ultra Office Furniture,Furniture,330,9952494.3,1293792.6,13.0,149
+PROD10078,"Sunder, Classic Women's Western Wear",Fashion,4837,3333515.6,1263666.56,37.91,2096
+PROD10362,"Mittal, Ultra Smart Watche",Watches,677,8103872.7,1234550.03,15.23,297
+PROD10521,Nath Basic Camera,Electronics,1288,14029187.5,1231400.54,8.78,548
+PROD10101,"Memon, Compact Action Figure",Toys,9660,6611354.1,1205038.5,18.23,4120
+PROD10129,Handa Pro Women's Casual,Footwear,1931,5101724.25,1174610.93,23.02,819
+PROD10015,"Nagy, Classic Storage",Furniture,739,10204540.65,1147563.57,11.25,335
+PROD10118,Acharya-Modi Premium Ayurveda,Health & Wellness,5701,4519847.15,1092234.92,24.17,2425
+PROD10281,Kala-Rattan Basic Kids Wear,Fashion,790,2693490.8,1012220.7,37.58,345
+PROD10035,Sankar Basic Supplement,Health & Wellness,4254,5840682.6,996142.32,17.06,1851
+PROD10323,"Chaudhari, Pro Storage",Furniture,383,6422498.3,973231.75,15.15,157
+PROD10441,Keer Essential Living Room,Furniture,209,5426538.55,956260.54,17.62,100
+PROD10112,Soman Classic Comic,Books,10493,11328187.4,953653.37,8.42,4448
+PROD10258,Wali-Nadig Basic Bath & Body,Personal Care,2982,3884437.5,941919.18,24.25,1272
+PROD10100,Sarin Compact Fans & Cooler,Appliances,730,9540046.05,930389.55,9.75,310
+PROD10122,Setty Deluxe Bedding,Home & Kitchen,733,5581410.4,929066.73,16.65,322
+PROD10327,"Murty, Pro Sports Shoe",Footwear,4273,3480924.9,853799.04,24.53,1843
+PROD10108,"Solanki, Deluxe Office Furniture",Furniture,439,10417955.6,853392.36,8.19,187
+PROD10498,Grewal Signature Men's Bottomwear,Fashion,1157,2746422.4,835706.32,30.43,500
+PROD10042,"Mistry, Ultra Skincare",Beauty,1285,3000514.6,831267.55,27.7,576
+PROD10157,Murthy Basic Ayurveda,Health & Wellness,1970,3242699.2,798461.1,24.62,864
+PROD10203,"Mistry, Basic Large Appliance",Appliances,8117,87640053.3,754143.07,0.86,3504
+PROD10019,Kala-Rattan Classic Dinnerware,Home & Kitchen,1719,4375897.95,739250.31,16.89,730
+PROD10349,Gupta-Chandra Everyday Fans & Cooler,Appliances,949,13207944.6,737904.29,5.59,420
+PROD10002,"Murty, Advanced Women's Casual",Footwear,984,2420474.0,707349.6799999999,29.22,431
+PROD10161,"Choudhury, Compact Wallet",Bags,583,2249808.9,704514.93,31.31,263
+PROD10439,Koshy Essential Backpack,Bags,916,2181379.2,664529.0,30.46,388
+PROD10418,Pingle Classic Grooming,Personal Care,1434,2238038.5,616672.06,27.55,608
+PROD10464,"Mittal, Signature Air Conditioner",Appliances,384,8794525.55,610970.99,6.95,175
+PROD10495,Acharya-Modi Essential Digital Watche,Watches,263,2565352.4,601702.35,23.45,112
+PROD10348,Dixit Everyday Travel Bag,Bags,791,2291595.75,593366.21,25.89,342
+PROD10174,"Prakash, Ultra Storage & Container",Home & Kitchen,1035,3773511.0,591413.85,15.67,445
+PROD10041,Morar Signature Action Figure,Toys,1026,2258487.0,589872.42,26.12,431
+PROD10459,"Saraf, Basic Men's Casual",Footwear,487,1877757.6,580676.93,30.92,208
+PROD10006,Sen Compact Cycling,Sports,727,3075802.7,570415.3,18.55,313
+PROD10468,Bhatt Ultra Cycling,Sports,315,2280258.75,559410.6,24.53,136
+PROD10335,"Sunder, Compact Pet Food",Pet Supplies,2932,2719345.2,554063.2,20.37,1264
+PROD10525,Madan-Kanda Ultra Travel Bag,Bags,1579,2192840.0,545785.1,24.89,698
+PROD10356,Lal Smart Cycling,Sports,322,2054453.45,524657.21,25.54,136
+PROD10202,Sidhu-Wadhwa Pro Men's Topwear,Fashion,838,1669961.0,524415.0,31.4,362
+PROD10196,Dutta-Chokshi Deluxe Fans & Cooler,Appliances,447,9900782.7,510716.28,5.16,186
+PROD10033,"Kade, Advanced Women's Western Wear",Fashion,338,1408301.4,470229.72000000003,33.39,141
+PROD10173,"Choudhury, Deluxe Digital Watche",Watches,316,1714301.55,468996.11,27.36,149
+PROD10328,"Sane, Basic Storage & Container",Home & Kitchen,356,2895746.25,465554.97,16.08,154
+PROD10255,Vaidya-D’Alia Smart Fitness Equipment,Sports,3681,1839082.2,455504.73,24.77,1599
+PROD10059,Rai Compact Wallet,Bags,374,1435434.0,452943.48,31.55,167
+PROD10057,"Solanki, Signature Cookware",Home & Kitchen,478,2365993.2,452195.92,19.11,202
+PROD10339,Goel Basic Headphone,Electronics,468,5094621.9,446857.74,8.77,205
+PROD10363,Vaidya-D’Alia Premium Women's Casual,Footwear,337,1628254.9,436727.37,26.82,142
+PROD10012,"Nair, Ultra Kitchen Appliance",Appliances,170,4089246.5,429948.9,10.51,71
+PROD10431,Palla Essential Cookware,Home & Kitchen,755,1986208.7,417801.9,21.04,306
+PROD10102,Brar Classic Smartphone,Electronics,387,5110345.1,417412.82,8.17,175
+PROD10524,Iyengar Basic Makeup,Beauty,2336,1442066.8,417216.88,28.93,1026
+PROD10473,Pingle Pro Men's Bottomwear,Fashion,521,1127873.1,416088.11,36.89,216
+PROD10049,Handa Compact Tablet,Electronics,238,5473018.8,400217.78,7.31,108
+PROD10387,"Chaudry, Everyday Winter Wear",Fashion,914,1091622.85,391517.13,35.87,388
+PROD10233,Soman Essential Cookware,Home & Kitchen,1110,3346036.4,375165.8,11.21,496
+PROD10366,Ghosh-Mitra Everyday Men's Topwear,Fashion,4158,1200251.25,361457.91000000003,30.12,1805
+PROD10067,Dutta-Chokshi Classic Formal Shoe,Footwear,1955,1300683.0,358666.25,27.58,845
+PROD10064,"Sampath, Basic Baby Gear",Baby Care,916,2225129.95,356966.27,16.04,391
+PROD10058,"Konda, Basic Smartphone",Electronics,463,29751584.5,351135.4300000001,1.18,204
+PROD10215,D’Alia-Chhabra Smart Men's Topwear,Fashion,329,1271902.8,350864.01,27.59,146
+PROD10148,"Bhargava, Essential Men's Bottomwear",Fashion,1263,1131357.15,347728.8,30.74,539
+PROD10066,Pingle Everyday Winter Wear,Fashion,649,928609.0,346949.24,37.36,282
+PROD10465,Barad-Singhal Compact Board Game,Toys,458,1347084.3,333773.04,24.78,189
+PROD10279,Kade-Sani Pro Grooming,Personal Care,1520,1420050.5,333493.7,23.48,662
+PROD10168,Grewal Ultra Soft Toy,Toys,656,1443702.0,331847.6,22.99,277
+PROD10503,Gola Ultra Kids Wear,Fashion,1092,1094322.75,321295.95,29.36,481
+PROD10087,Varma-Nayak Classic Home Decor,Home & Kitchen,398,2453179.65,320293.67,13.06,171
+PROD10372,Kala-Vaidya Premium Sandals & Flip Flop,Footwear,866,1419569.55,319515.73,22.51,381
+PROD10515,Kade-Sani Basic Sandals & Flip Flop,Footwear,244,1231744.8,319011.56,25.9,94
+PROD10490,Mallick Basic Handbag,Bags,1133,1091479.65,316836.22000000003,29.03,495
+PROD10257,Nori-Chopra Smart Headphone,Electronics,395,16202102.4,304395.2,1.88,170
+PROD10071,Kapoor Classic Laptop,Electronics,334,3213390.0,299470.46,9.32,144
+PROD10142,Choudhury Basic Men's Topwear,Fashion,691,834764.0,297124.54,35.59,305
+PROD10144,"Sen, Pro Makeup",Beauty,815,985699.5,294595.8,29.89,348
+PROD10282,"Saraf, Classic Dinnerware",Home & Kitchen,504,2597320.5,294171.54,11.33,218
+PROD10070,"Bhargava, Signature Kids Wear",Fashion,605,965001.5,292392.75,30.3,268
+PROD10509,Thaman-Sandhu Premium Home Decor,Home & Kitchen,2566,2387865.5,289313.72,12.12,1123
+PROD10207,"Iyer, Ultra Men's Topwear",Fashion,934,761298.0,283388.88,37.22,407
+PROD10272,"Nagy, Basic Oral Care",Personal Care,1190,1128678.65,279899.25,24.8,545
+PROD10047,"Ray, Pro Office Furniture",Furniture,115,3146903.5,276742.7,8.79,46
+PROD10181,Amble Essential Yoga,Sports,1144,1595640.0,274937.76,17.23,512
+PROD10289,Memon Pro Backpack,Bags,592,793878.75,263381.63,33.18,255
+PROD10021,Barad-Singhal Advanced Men's Bottomwear,Fashion,1162,955058.75,263227.19,27.56,522
+PROD10485,Randhawa-Deep Compact Analog Watche,Watches,449,1151448.25,254876.07,22.14,184
+PROD10242,Murthy Compact Educational Toy,Toys,920,985931.1,253574.3,25.72,385
+PROD10305,Patla-Gaba Advanced Soft Toy,Toys,1105,924235.2,251478.05,27.21,479
+PROD10270,Roy-Sibal Essential Yoga,Sports,242,1248510.9,250655.36000000002,20.08,105
+PROD10127,Morar Deluxe Men's Casual,Footwear,350,768047.45,249459.45,32.48,157
+PROD10249,"Nagy, Everyday Headphone",Electronics,275,4783126.4,248200.4,5.19,122
+PROD10412,Pant-Kadakia Pro Home Decor,Home & Kitchen,231,2323733.4,247828.8,10.67,99
+PROD10415,Handa Compact Men's Topwear,Fashion,357,758750.1,247593.93,32.63,146
+PROD10131,Parmar Compact Winter Wear,Fashion,620,884406.5,245384.9,27.75,263
+PROD10163,Gandhi-Lanka Smart Pet Grooming,Pet Supplies,1041,2402808.0,244263.27000000002,10.17,452
+PROD10298,Handa Advanced Diaper,Baby Care,599,1149719.35,239287.27,20.81,251
+PROD10097,"Ahluwalia, Basic Analog Watche",Watches,178,979114.2,236987.7,24.2,80
+PROD10055,Kaul Classic Smart Watche,Watches,111,1561000.6,233295.19,14.95,48
+PROD10167,Boase-Narayanan Deluxe Phone Case,Mobile Accessories,998,1420526.25,232077.91,16.34,436
+PROD10512,Grewal Classic Ayurveda,Health & Wellness,1318,1010961.6,231957.7,22.94,568
+PROD10128,"Choudhury, Smart Smartphone",Electronics,128,5841892.4,230422.32,3.94,51
+PROD10267,Morar Basic Art Supplie,Stationery,1423,1237480.0,221799.52000000002,17.92,605
+PROD10499,"Konda, Premium Bedding",Home & Kitchen,4204,1135289.75,220036.91,19.38,1809
+PROD10239,Pant-Kadakia Signature Handbag,Bags,638,1027555.65,219298.97,21.34,279
+PROD10442,Bhatt Essential Camera,Electronics,133,5280742.35,214918.65,4.07,50
+PROD10155,"Ahluwalia, Deluxe Dinnerware",Home & Kitchen,1635,1656880.2,213404.1,12.88,690
+PROD10007,Gara-Chad Ultra Women's Ethnic Wear,Fashion,1734,679380.75,213229.53,31.39,741
+PROD10210,Kapoor Smart Power Bank,Mobile Accessories,2032,1083912.05,209379.89,19.32,864
+PROD10292,Wali-Nadig Signature Home Decor,Home & Kitchen,331,1507846.2,207132.05,13.74,146
+PROD10374,"Bhargava, Basic Board Game",Toys,1409,1133749.05,203513.16,17.95,617
+PROD10251,"Dugar, Essential Travel Bag",Bags,297,724976.0,203357.87,28.05,134
+PROD10147,Iyengar Smart Women's Casual,Footwear,312,615586.35,197609.31,32.1,138
+PROD10216,Nath Basic Winter Wear,Fashion,1569,536111.55,196579.95,36.67,657
+PROD10104,Nath Classic Women's Casual,Footwear,543,725824.35,190828.17,26.29,231
+PROD10329,Ray Advanced Fragrance,Beauty,341,667344.6,189358.08,28.37,149
+PROD10382,Zacharia Pro Handbag,Bags,1164,705841.5,188559.9,26.71,508
+PROD10472,"Bhat, Advanced Home Decor",Home & Kitchen,414,1057434.2,187094.42,17.69,188
+PROD10548,Chanda Everyday Kids Wear,Fashion,1026,628747.0,185556.04,29.51,441
+PROD10115,Rai Essential Travel Bag,Bags,515,643270.2,181830.2,28.27,228
+PROD10160,"Bhagat, Premium Action Figure",Toys,554,707764.2,181087.48,25.59,253
+PROD10371,Sood Advanced Wallet,Bags,798,633673.0,180201.52,28.44,330
+PROD10268,"Bir, Smart Screen Guard",Mobile Accessories,1080,1094470.65,179678.25,16.42,474
+PROD10011,Bhatt Smart Women's Casual,Footwear,581,586602.9,177352.31,30.23,241
+PROD10211,D’Alia-Chhabra Ultra Storage & Container,Home & Kitchen,3213,1340673.6,174900.81,13.05,1405
+PROD10040,Setty Advanced Staple,Grocery,1121,1613030.2,174495.74,10.82,489
+PROD10505,Murthy Ultra Men's Topwear,Fashion,464,550564.8,172112.48,31.26,197
+PROD10535,Naik Signature Non-Fiction,Books,1437,1105744.9,167800.63,15.18,620
+PROD10186,Gupta-Chandra Pro Storage,Furniture,292,1913942.25,165078.33,8.63,131
+PROD10317,"Krish, Basic Men's Topwear",Fashion,1394,498398.05,163865.93,32.88,594
+PROD10263,Sabharwal-Kothari Premium Wallet,Bags,335,583789.8,161827.15,27.72,140
+PROD10023,"Prakash, Advanced Phone Case",Mobile Accessories,948,720957.85,160547.65,22.27,405
+PROD10050,Boase-Narayanan Classic Women's Ethnic Wear,Fashion,504,569489.85,160398.09,28.17,214
+PROD10404,"Sami, Signature Wallet",Bags,136,509437.8,159787.24,31.37,57
+PROD10301,"Choudhury, Ultra Laptop",Electronics,1777,49566590.25,159450.8899999999,0.32,759
+PROD10322,Naik Everyday Notebook,Stationery,7128,873985.7,158334.5,18.12,3029
+PROD10135,"Yadav, Ultra Electronic Instrument",Musical Instruments,1088,921374.4,157369.92,17.08,454
+PROD10409,Sarin Deluxe Kids Wear,Fashion,227,475621.95,157318.01,33.08,99
+PROD10077,Gupta-Chandra Everyday Wallet,Bags,531,594854.0,156412.61000000002,26.29,224
+PROD10048,"Choudhury, Basic Cricket Gear",Sports,459,810105.3,154478.88,19.07,200
+PROD10117,Gara-Chad Basic Home Decor,Home & Kitchen,1184,1120879.7,153859.54,13.73,523
+PROD10209,Kohli-Divan Ultra Backpack,Bags,941,498473.7,151207.06,30.33,403
+PROD10085,Khatri-Bhardwaj Deluxe Office Stationery,Stationery,1475,1103577.6,150668.6,13.65,633
+PROD10001,Gupta-Chandra Essential Men's Bottomwear,Fashion,132,463144.5,149578.5,32.3,62
+PROD10228,Amble Advanced Art Supplie,Stationery,965,703411.8,148797.35,21.15,420
+PROD10126,Roy-Sibal Premium Office Stationery,Stationery,962,753252.5,148741.32,19.75,412
+PROD10227,Kala-Vaidya Premium Men's Casual,Footwear,127,532713.65,147687.75,27.72,55
+PROD10508,Parmer Essential Yoga,Sports,1061,565576.75,142152.87,25.13,478
+PROD10294,Gola Deluxe Soft Toy,Toys,1107,631959.9,141448.2,22.38,465
+PROD10365,Bhatti-Kakar Everyday Travel Bag,Bags,1983,624378.6,140665.41,22.53,837
+PROD10346,Gupta-Kumar Basic Cable,Mobile Accessories,1943,758189.25,138760.85,18.3,848
+PROD10004,"Sami, Premium Home Decor",Home & Kitchen,1898,613221.35,136861.31,22.32,812
+PROD10052,Setty Smart Makeup,Beauty,442,541722.0,135921.8,25.09,197
+PROD10220,"Konda, Advanced Men's Casual",Footwear,352,490993.95,135072.67,27.51,154
+PROD10425,"Khanna, Compact Men's Casual",Footwear,439,414234.0,134779.77,32.54,193
+PROD10030,"Sen, Classic Smartwatche",Electronics,773,2246384.7,132600.74,5.9,347
+PROD10429,Bhatti-Kakar Everyday Digital Watche,Watches,1220,575415.9,132324.1,23.0,523
+PROD10383,"Mittal, Signature Educational Toy",Toys,1574,717280.2,131626.28,18.35,682
+PROD10022,"Cherian, Smart Office Furniture",Furniture,65,873316.6,131374.75,15.04,28
+PROD10193,Gola Signature Board Game,Toys,867,491208.25,130562.26,26.58,372
+PROD10259,Kar-Issac Premium Storage & Container,Home & Kitchen,165,1058488.0,124418.05,11.75,72
+PROD10145,"Mittal, Premium Living Room",Furniture,315,1236490.4,121116.35,9.8,123
+PROD10469,"Bhargava, Ultra Home Decor",Home & Kitchen,4954,1083842.5,120289.5,11.1,2141
+PROD10192,Acharya-Modi Compact Ayurveda,Health & Wellness,1648,846717.85,120098.17,14.18,722
+PROD10416,Barad-Singhal Smart Fiction,Books,891,720493.4,118195.22,16.4,388
+PROD10010,"Virk, Deluxe Home Decor",Home & Kitchen,864,654962.1,117908.34,18.0,372
+PROD10003,Madan-Kanda Signature Bedding,Home & Kitchen,199,979288.8,117485.47,12.0,86
+PROD10284,Upadhyay-Ratta Everyday Sandals & Flip Flop,Footwear,157,374440.7,117029.78,31.25,68
+PROD10491,"Baral, Smart Office Furniture",Furniture,211,775411.2,116321.05,15.0,95
+PROD10449,Kaul Pro Storage & Container,Home & Kitchen,263,1169565.6,115464.23,9.87,114
+PROD10357,Keer Compact Men's Bottomwear,Fashion,103,324948.85,113128.32,34.81,45
+PROD10370,"Loke, Smart Fragrance",Beauty,844,367154.55,113034.59,30.79,374
+PROD10422,"Lala, Classic Storage & Container",Home & Kitchen,1999,1018251.5,112144.78,11.01,859
+PROD10414,"Nair, Ultra Storage & Container",Home & Kitchen,711,773443.75,111694.72,14.44,312
+PROD10062,Acharya-Modi Signature Haircare,Beauty,355,548347.8,111499.0,20.33,140
+PROD10446,Dewan-Koshy Advanced Cable,Mobile Accessories,440,525799.15,109937.55,20.91,191
+PROD10089,"Khanna, Pro Oral Care",Personal Care,677,392498.7,108781.54,27.72,292
+PROD10376,Bhatti-Kakar Everyday Speaker,Electronics,1383,6787753.2,108706.83,1.6,596
+PROD10436,"Sunder, Classic Men's Bottomwear",Fashion,445,323996.4,108158.05,33.38,195
+PROD10054,Thaman-Sandhu Smart Kitchen Appliance,Appliances,143,1974272.3,107892.07,5.46,64
+PROD10273,Dave Essential Large Appliance,Appliances,260,942388.2,107702.40000000001,11.43,111
+PROD10549,"Sunder, Smart Medical Device",Health & Wellness,849,638128.6,107503.6,16.85,374
+PROD10073,"Sami, Smart Car Accessorie",Automotive Accessories,473,566406.0,104384.33,18.43,206
+PROD10171,Naik Signature Sandals & Flip Flop,Footwear,314,319063.8,103763.42,32.52,133
+PROD10293,Salvi Ultra Diaper,Baby Care,362,698445.0,102618.34,14.69,163
+PROD10175,"Dugar, Everyday Formal Shoe",Footwear,594,344597.75,100974.59,29.3,266
+PROD10107,Nori-Chopra Essential Travel Bag,Bags,321,419640.0,100662.3,23.99,146
+PROD10262,Boase-Mallick Advanced Action Figure,Toys,880,405455.3,100227.3,24.72,382
+PROD10225,"Chaudhari, Ultra Fragrance",Beauty,1943,372465.5,98541.36,26.46,864
+PROD10478,"Shetty, Compact Living Room",Furniture,105,1250065.2,97933.8,7.83,44
+PROD10331,Madan-Kanda Smart Home Decor,Home & Kitchen,796,574550.9,97834.46,17.03,349
+PROD10494,Ahuja-Dutta Classic Women's Ethnic Wear,Fashion,141,285833.85,97422.6,34.08,62
+PROD10039,"Nair, Premium Storage",Furniture,111,671674.0,97115.8,14.46,49
+PROD10484,Lal Essential Laptop,Electronics,1466,5142456.9,96734.11999999998,1.88,609
+PROD10308,Gara-Chad Essential Cookware,Home & Kitchen,479,442029.0,96507.14,21.83,209
+PROD10269,Barad-Singhal Deluxe Grooming,Personal Care,2609,410170.5,95890.36,23.38,1108
+PROD10037,Behl-Chanda Smart Kids Wear,Fashion,271,293756.0,95045.25,32.36,124
+PROD10397,Borra Premium Smartwatche,Electronics,265,11674604.0,94978.50000000001,0.81,109
+PROD10136,Chanda Deluxe Outdoor Sport,Sports,203,382503.6,94513.59,24.71,83
+PROD10280,Parmer Premium Ayurveda,Health & Wellness,1362,545247.2,94411.58,17.32,602
+PROD10200,"Khanna, Deluxe Sports Shoe",Footwear,187,320048.4,93924.26,29.35,82
+PROD10091,Behl-Chanda Premium Women's Ethnic Wear,Fashion,197,303556.0,93055.59,30.66,84
+PROD10401,Roy-Sibal Advanced Handbag,Bags,326,342030.0,92571.54,27.07,148
+PROD10146,Rastogi Essential Speaker,Electronics,337,1382465.7,92460.03,6.69,144
+PROD10419,Rastogi Premium Cable,Mobile Accessories,618,493570.35000000003,91616.97,18.56,277
+PROD10138,Sankar Advanced Women's Ethnic Wear,Fashion,249,257940.0,91102.53,35.32,120
+PROD10381,"Sane, Signature Grooming",Personal Care,302,436712.8,90974.14,20.83,131
+PROD10454,Shanker-Dhar Everyday Formal Shoe,Footwear,751,316329.6,90946.99,28.75,317
+PROD10450,"Dash, Pro Ayurveda",Health & Wellness,273,361782.8,90278.84,24.95,122
+PROD10092,"Mittal, Premium Snack",Grocery,2483,1982291.8,89302.26000000001,4.51,1064
+PROD10162,"Nagy, Advanced Speaker",Electronics,275,889216.8,89225.3,10.03,121
+PROD10250,"Ray, Basic Women's Western Wear",Fashion,397,278144.0,87127.45,31.32,161
+PROD10470,Barad-Singhal Ultra Sports Shoe,Footwear,566,287943.6,86340.06,29.99,248
+PROD10451,"Divan, Compact Winter Wear",Fashion,138,236949.3,85926.24,36.26,64
+PROD10141,Choudhury Ultra Makeup,Beauty,360,288141.9,85512.3,29.68,156
+PROD10124,"Iyer, Advanced Baby Food",Baby Care,2533,618368.8,85374.94,13.81,1077
+PROD10224,Grewal Smart Power Bank,Mobile Accessories,336,352728.0,83951.52,23.8,158
+PROD10378,Grewal Premium Supplement,Health & Wellness,581,339519.15,83768.76,24.67,247
+PROD10417,Goda Ultra Air Conditioner,Appliances,8678,19891198.8,83229.89999999997,0.42,3742
+PROD10433,Bhatti-Kakar Advanced Storage & Container,Home & Kitchen,556,691348.3,82522.74,11.94,240
+PROD10316,"Loke, Signature Office Stationery",Stationery,1962,526990.7,82087.58,15.58,845
+PROD10189,Merchant-Datta Everyday Winter Wear,Fashion,207,231361.5,81238.89,35.11,91
+PROD10212,Gara-Chad Signature Electronic Instrument,Musical Instruments,110,796005.6,80768.0,10.15,53
+PROD10354,Ramakrishnan Signature Winter Wear,Fashion,110,226671.2,77994.1,34.41,43
+PROD10170,Dave Ultra Dinnerware,Home & Kitchen,135,452660.2,76955.2,17.0,60
+PROD10237,Kalla-Bhardwaj Signature Educational Toy,Toys,445,460902.0,75527.55,16.39,187
+PROD10120,Bhatt-Rajan Deluxe Kitchen Appliance,Appliances,89,732002.7,75486.19,10.31,40
+PROD10194,Boase-Narayanan Ultra Speaker,Electronics,277,1968273.0,75418.43,3.83,114
+PROD10303,"Sami, Essential Men's Bottomwear",Fashion,135,251686.4,74440.85,29.58,61
+PROD10287,Behl-Chanda Everyday Backpack,Bags,168,306414.7,73039.18000000001,23.84,73
+PROD10221,Bhatt-Rajan Everyday Fragrance,Beauty,525,333843.6,72556.35,21.73,220
+PROD10537,Mody-Kari Signature Wallet,Bags,176,218484.0,72171.68,33.03,74
+PROD10134,Palla Signature Charger,Mobile Accessories,758,257969.4,71054.18,27.54,316
+PROD10500,"Lall, Signature Women's Ethnic Wear",Fashion,191,191597.2,69869.08,36.47,87
+PROD10325,"Nair, Everyday Sandals & Flip Flop",Footwear,422,270040.8,68092.7,25.22,196
+PROD10106,"Loke, Ultra Staple",Grocery,608,786575.6,67925.68,8.64,260
+PROD10172,Mangal-Sampath Ultra Packaged Food,Grocery,1520,649563.6,67312.4,10.36,673
+PROD10369,"Baral, Signature Office Furniture",Furniture,361,953220.6,67037.8,7.03,162
+PROD10460,Patla-Gaba Classic Percussion,Musical Instruments,26,530246.85,66998.09,12.64,13
+PROD10320,"Shetty, Premium Digital Watche",Watches,755,337625.1,66519.7,19.7,326
+PROD10169,Gala Compact Winter Wear,Fashion,750,215282.1,66032.1,30.67,329
+PROD10045,"Nagy, Deluxe Skincare",Beauty,296,224972.0,65765.44,29.23,141
+PROD10467,"Yohannan, Advanced Electronic Instrument",Musical Instruments,640,1750298.8,63834.799999999996,3.65,279
+PROD10265,Gupta-Chandra Deluxe Sandals & Flip Flop,Footwear,172,254165.65,63529.45,25.0,75
+PROD10313,Bajwa Basic Cookware,Home & Kitchen,193,282216.0,63039.409999999996,22.34,88
+PROD10154,"Yohannan, Deluxe Educational Toy",Toys,119,224815.5,61196.45,27.22,52
+PROD10432,Gola Essential Fans & Cooler,Appliances,830,42737440.35,59678.65000000001,0.14,371
+PROD10402,Mutti Advanced Dinnerware,Home & Kitchen,345,402630.75,59652.450000000004,14.82,145
+PROD10396,"Bala, Advanced Sports Shoe",Footwear,303,261498.6,59403.659999999996,22.72,124
+PROD10520,Kohli-Divan Ultra Travel Bag,Bags,305,182554.9,58907.9,32.27,126
+PROD10358,Barad-Singhal Smart Fragrance,Beauty,635,192454.5,58482.200000000004,30.39,260
+PROD10016,"Loke, Compact Fans & Cooler",Appliances,750,1014790.7,58413.2,5.76,335
+PROD10119,Ramakrishnan Advanced Formal Shoe,Footwear,124,279253.4,57586.04,20.62,59
+PROD10394,"Hayer, Smart Women's Western Wear",Fashion,486,171824.85,57580.83,33.51,220
+PROD10084,Sabharwal-Kothari Pro Kids Wear,Fashion,65,147738.6,57397.7,38.85,30
+PROD10254,"Mittal, Smart Screen Guard",Mobile Accessories,629,340907.0,56139.83,16.47,271
+PROD10247,Setty Ultra Baby Food,Baby Care,1383,445676.1,56126.49,12.59,606
+PROD10080,"Sane, Everyday Women's Western Wear",Fashion,260,140998.45,55190.65,39.14,113
+PROD10506,Chander Advanced Oral Care,Personal Care,582,212807.7,54218.52,25.48,243
+PROD10400,Karpe Advanced Board Game,Toys,191,286586.4,53545.39,18.68,82
+PROD10025,Kade-Sani Basic Snack,Grocery,424,547552.5,53346.58,9.74,192
+PROD10188,Karpe Pro Soft Toy,Toys,67,201102.4,52589.53,26.15,29
+PROD10544,Kale Premium Home Decor,Home & Kitchen,296,537380.8,52364.08,9.74,135
+PROD10518,Chanda Ultra Dairy,Grocery,509,883287.9,52080.72,5.9,225
+PROD10261,"Lala, Everyday Pens & Pencil",Stationery,546,292981.0,51146.68,17.46,229
+PROD10158,"Ray, Signature Board Game",Toys,376,183150.8,50494.24,27.57,163
+PROD10024,Patla-Gaba Signature Haircare,Beauty,963,161018.35,49820.74,30.94,417
+PROD10528,"Kade, Deluxe Charger",Mobile Accessories,943,195121.2,49635.16,25.44,422
+PROD10026,"Cherian, Everyday Handbag",Bags,259,151704.75,48796.28,32.17,120
+PROD10151,Randhawa-Deep Advanced Men's Bottomwear,Fashion,106,163485.0,48579.94,29.72,47
+PROD10226,"Loke, Everyday Bath & Body",Personal Care,726,183474.3,48372.96,26.36,318
+PROD10542,"Mital, Compact Skincare",Beauty,67,149018.7,48162.93,32.32,31
+PROD10511,Sidhu-Wadhwa Deluxe Makeup,Beauty,943,189120.95,47784.11,25.27,421
+PROD10235,"Yohannan, Pro String Instrument",Musical Instruments,210,270307.2,46443.0,17.18,86
+PROD10218,Kade-Sani Premium Comic,Books,790,406002.6,46386.7,11.43,336
+PROD10130,Gola Compact Winter Wear,Fashion,169,145640.0,46038.159999999996,31.61,68
+PROD10116,Chander Pro Headphone,Electronics,347,1043481.05,45411.89,4.35,157
+PROD10487,Amble Ultra Bedding,Home & Kitchen,87,205550.4,45363.39,22.07,38
+PROD10502,Morar Everyday Women's Western Wear,Fashion,79,131260.8,45241.65,34.47,39
+PROD10187,Kapoor Classic Grooming,Personal Care,1780,200301.4,45067.6,22.5,768
+PROD10264,Gala Essential Pet Food,Pet Supplies,447,300681.15,45001.619999999995,14.97,194
+PROD10299,"Lall, Essential Charger",Mobile Accessories,439,187451.95,43714.57,23.32,189
+PROD10461,"Yadav, Classic Men's Bottomwear",Fashion,215,126287.7,43517.0,34.46,92
+PROD10504,Bhatt Compact Bath & Body,Personal Care,186,174814.2,43304.76,24.77,88
+PROD10448,"Khanna, Signature Yoga",Sports,95,202605.4,43117.5,21.28,43
+PROD10140,Setty Essential Home Decor,Home & Kitchen,108,247117.0,42900.88,17.36,43
+PROD10479,"Bir, Advanced Grooming",Personal Care,268,176205.0,42845.52,24.32,110
+PROD10081,Bhatti-Kakar Premium Fitness Equipment,Sports,448,181016.9,42275.78,23.35,193
+PROD10185,"Mistry, Everyday Makeup",Beauty,290,138388.25,42198.15,30.49,120
+PROD10164,Rai Advanced Power Bank,Mobile Accessories,1013,185862.6,41986.21,22.59,454
+PROD10123,"Prakash, Basic Office Equipment",Office Supplies,419,655650.15,41706.21,6.36,178
+PROD10285,Brar Premium Men's Bottomwear,Fashion,332,108108.45,40895.05,37.83,140
+PROD10245,"Saraf, Classic Ayurveda",Health & Wellness,224,218536.35,40445.15,18.51,107
+PROD10536,Pant-Kadakia Pro Makeup,Beauty,292,178300.5,40108.58,22.49,125
+PROD10326,"Lala, Smart Haircare",Beauty,180,138173.4,39983.4,28.94,84
+PROD10103,Rai Advanced Car Care,Automotive Accessories,51,220632.85,39671.08,17.98,22
+PROD10094,Morar Basic Art Supplie,Stationery,458,195985.3,39170.68,19.99,200
+PROD10183,Boase-Mallick Signature Action Figure,Toys,198,146769.5,38944.64,26.53,82
+PROD10452,Buch-Kaul Everyday Men's Topwear,Fashion,156,127872.9,38046.54,29.75,65
+PROD10330,Varma-Nayak Premium Women's Western Wear,Fashion,304,98865.84999999999,37628.09,38.06,130
+PROD10053,Kala-Vaidya Compact Oral Care,Personal Care,88,155024.1,36921.94,23.82,43
+PROD10256,"Lanka, Essential Laptop",Electronics,150,795306.2000000001,36285.2,4.56,69
+PROD10477,Dutta Compact Board Game,Toys,358,139702.5,35972.0,25.75,144
+PROD10098,"Boase, Basic Grooming",Personal Care,1154,151587.75,35726.15,23.57,482
+PROD10232,Boase-Mallick Advanced Cable,Mobile Accessories,100,126649.8,35523.8,28.05,41
+PROD10474,Boase-Mallick Classic Tablet,Electronics,78,2546802.0,35409.479999999996,1.39,30
+PROD10125,Handa Compact Winter Wear,Fashion,304,100350.4,35370.4,35.25,130
+PROD10191,Barad-Singhal Pro Living Room,Furniture,76,288360.55,34876.99,12.09,35
+PROD10038,Sidhu-Wadhwa Compact Pens & Pencil,Stationery,897,233103.0,34507.2,14.8,379
+PROD10286,Upadhyay-Ratta Classic Men's Bottomwear,Fashion,70,91800.0,34497.3,37.58,31
+PROD10195,"Lall, Basic Fragrance",Beauty,113,110966.0,33208.44,29.93,48
+PROD10434,Gara-Chad Advanced Ayurveda,Health & Wellness,1398,204760.75,33128.29,16.18,612
+PROD10283,"Hayer, Deluxe Skincare",Beauty,177,113025.9,32119.2,28.42,76
+PROD10361,Sood Basic Kitchen Appliance,Appliances,457,1709791.2,31833.440000000006,1.86,195
+PROD10046,"Virk, Classic Winter Wear",Fashion,273,111230.2,31596.1,28.41,113
+PROD10018,Rai Premium Non-Fiction,Books,1395,254856.0,31558.35,12.38,598
+PROD10253,Gupta-Chandra Everyday Children's Book,Books,600,217488.6,31470.6,14.47,278
+PROD10069,"Bala, Signature Academic",Books,214,242959.2,31240.440000000002,12.86,93
+PROD10440,Soman Essential Car Accessorie,Automotive Accessories,927,274337.5,31222.48,11.38,403
+PROD10214,"Ray, Everyday Yoga",Sports,421,138052.1,31021.27,22.47,183
+PROD10132,Dewan-Koshy Classic Diaper,Baby Care,328,150527.95,30424.190000000002,20.21,135
+PROD10197,Borra Compact Action Figure,Toys,52,140005.8,30144.36,21.53,19
+PROD10496,"Divan, Everyday Ayurveda",Health & Wellness,551,119967.5,29796.35,24.84,232
+PROD10061,Varma-Nayak Pro Women's Western Wear,Fashion,101,93760.2,29588.84,31.56,48
+PROD10315,Kala-Vaidya Everyday Medical Device,Health & Wellness,308,137671.95,29339.11,21.31,133
+PROD10399,Ray Essential Dairy,Grocery,532,829163.8,29089.0,3.51,242
+PROD10337,"Dash, Essential Women's Western Wear",Fashion,40,79703.45,28786.65,36.12,17
+PROD10489,"Sen, Premium Packaged Food",Grocery,631,319382.8,28681.1,8.98,278
+PROD10314,Nath Deluxe Phone Case,Mobile Accessories,447,113075.35,28502.95,25.21,202
+PROD10388,Gara-Chad Pro Men's Bottomwear,Fashion,101,76981.95,28344.39,36.82,43
+PROD10462,Borra Signature Printer,Office Supplies,752,217141.65,28246.77,13.01,343
+PROD10352,"Virk, Compact Wallet",Bags,30,121680.9,28230.0,23.2,14
+PROD10005,Bhatt Essential Skincare,Beauty,426,93183.75,28171.89,30.23,185
+PROD10083,Dave Essential Cable,Mobile Accessories,177,100824.75,27934.38,27.71,76
+PROD10476,Mutti Basic Fragrance,Beauty,144,114480.0,27908.64,24.38,63
+PROD10297,"Prakash, Advanced Skincare",Beauty,878,129574.0,27778.68,21.44,374
+PROD10453,"Chaudhry, Compact Home Decor",Home & Kitchen,406,195162.8,27456.38,14.07,175
+PROD10065,Behl-Chanda Advanced Yoga,Sports,31,195639.3,27290.7,13.95,14
+PROD10514,Naik Pro Smartwatche,Electronics,63,394910.75,27227.63,6.89,23
+PROD10076,Dutta Basic Medical Device,Health & Wellness,185,108347.8,26683.25,24.63,79
+PROD10345,"Rastogi, Advanced Home Decor",Home & Kitchen,261,248856.45,26541.87,10.67,115
+PROD10310,"Boase, Pro Men's Topwear",Fashion,252,92862.8,26130.68,28.14,123
+PROD10497,"Lall, Smart Yoga",Sports,154,112272.25,26023.010000000002,23.18,70
+PROD10541,Mangal-Sampath Deluxe Children's Book,Books,1994,260596.5,25743.18,9.88,869
+PROD10199,Pant-Kadakia Basic Soft Toy,Toys,390,170903.55,24747.15,14.48,170
+PROD10099,"Memon, Premium Office Equipment",Office Supplies,914,232559.7,24460.18,10.52,396
+PROD10028,Grewal Premium Makeup,Beauty,130,84113.0,24353.3,28.95,59
+PROD10395,Gala Basic Kids Wear,Fashion,204,69876.0,24190.2,34.62,100
+PROD10318,Roy-Sibal Premium Baby Food,Baby Care,371,139691.2,23004.28,16.47,169
+PROD10443,"Yadav, Signature Yoga",Sports,373,109633.0,22958.989999999998,20.94,164
+PROD10447,Dutta Premium Backpack,Bags,46,77437.8,22703.32,29.32,22
+PROD10013,Andra Smart Backpack,Bags,130,115211.4,22548.7,19.57,52
+PROD10093,Handa Everyday Office Stationery,Stationery,253,163352.1,22471.58,13.76,105
+PROD10406,Grewal Basic Storage & Container,Home & Kitchen,437,146243.0,22021.38,15.06,191
+PROD10271,Dave Smart Staple,Grocery,472,585979.2,21934.48,3.74,214
+PROD10438,Wali-Nadig Premium Pens & Pencil,Stationery,312,131405.75,21821.99,16.61,130
+PROD10547,Mody-Kari Signature Ayurveda,Health & Wellness,155,159350.95,21752.8,13.65,72
+PROD10368,Pant-Kadakia Everyday Non-Fiction,Books,924,281022.0,21738.36,7.74,397
+PROD10044,Keer Premium Men's Bottomwear,Fashion,65,64170.0,21089.95,32.87,30
+PROD10463,Varma-Nayak Basic Bedding,Home & Kitchen,177,125082.8,20994.41,16.78,82
+PROD10109,Dutta Advanced Soft Toy,Toys,196,93349.8,20827.84,22.31,80
+PROD10420,Karpe Advanced Travel Bag,Bags,106,64624.0,20534.36,31.78,46
+PROD10336,Gupta-Kumar Advanced Bath & Body,Personal Care,123,78626.25,20192.64,25.68,55
+PROD10166,Upadhyay Basic Speaker,Electronics,155,10321664.05,19838.60000000003,0.19,70
+PROD10275,Ghosh-Mitra Signature Bedding,Home & Kitchen,76,85959.95,19797.39,23.03,33
+PROD10351,Rai Deluxe Action Figure,Toys,234,87554.45,19263.89,22.0,99
+PROD10312,Ray Everyday Packaged Food,Grocery,610,183620.5,19054.7,10.38,260
+PROD10184,Barad-Singhal Ultra Pet Food,Pet Supplies,91,93542.4,18976.09,20.29,37
+PROD10149,Dave Ultra Cookware,Home & Kitchen,296,100631.7,18684.1,18.57,133
+PROD10543,Kalla-Bhardwaj Everyday Staple,Grocery,186,228046.0,18211.960000000003,7.99,79
+PROD10017,"Chaudhry, Signature Academic",Books,1745,302145.0,18146.25,6.01,776
+PROD10032,Dara-Kota Advanced Academic,Books,89,113814.75,18067.66,15.87,41
+PROD10444,Borra Pro Staple,Grocery,651,366563.2,18050.35,4.92,285
+PROD10457,Ahuja-Dutta Premium Fragrance,Beauty,490,68374.4,17728.0,25.93,204
+PROD10143,"Sane, Advanced Storage & Container",Home & Kitchen,99,86494.8,17168.07,19.85,40
+PROD10486,"Yohannan, Deluxe Yoga",Sports,176,72840.0,16917.76,23.23,77
+PROD10150,"Chaudhari, Classic Phone Case",Mobile Accessories,247,57354.7,16854.11,29.39,107
+PROD10410,"Bhagat, Everyday Cable",Mobile Accessories,108,77596.0,16712.079999999998,21.54,45
+PROD10493,Behl-Chanda Classic Medical Device,Health & Wellness,175,105206.2,16542.45,15.72,75
+PROD10423,Parmer Premium Diaper,Baby Care,82,76482.0,16344.84,21.37,35
+PROD10343,Keer Ultra Car Accessorie,Automotive Accessories,985,171105.0,16006.9,9.36,428
+PROD10111,"Chaudry, Everyday Staple",Grocery,902,149772.25,15753.09,10.52,401
+PROD10390,Ramakrishnan Advanced Packaged Food,Grocery,1182,479127.4,15688.84,3.27,504
+PROD10379,Andra Smart Art Supplie,Stationery,1644,71629.25,15535.970000000001,21.69,700
+PROD10386,Iyengar Deluxe Storage & Container,Home & Kitchen,210,68579.5,15533.5,22.65,88
+PROD10302,Wali-Nadig Everyday Children's Book,Books,160,106598.7,15077.1,14.14,66
+PROD10545,Ray Classic Phone Case,Mobile Accessories,132,58880.0,14913.44,25.33,50
+PROD10295,Parmar Deluxe Medical Device,Health & Wellness,257,75718.0,14855.26,19.62,106
+PROD10413,"Kade, Compact Bedroom",Furniture,97,208139.65,14810.89,7.12,43
+PROD10205,"Lala, Smart Children's Book",Books,877,113508.0,14801.65,13.04,376
+PROD10311,Wali-Nadig Basic Beverage,Grocery,764,393738.0,14732.880000000001,3.74,308
+PROD10060,Batta Advanced Cable,Mobile Accessories,244,65543.3,14354.539999999999,21.9,104
+PROD10208,Goda Basic Children's Book,Books,181,169606.5,14098.54,8.31,80
+PROD10513,Gupta-Kumar Basic Cookware,Home & Kitchen,268,108171.3,14044.34,12.98,123
+PROD10219,Shan Signature Women's Western Wear,Fashion,122,43070.0,13826.6,32.1,54
+PROD10342,Kalla-Bhardwaj Compact Handbag,Bags,108,44803.2,13710.0,30.6,45
+PROD10165,"Bhat, Advanced Phone Case",Mobile Accessories,310,90076.2,13255.1,14.72,129
+PROD10229,Chanda Premium Staple,Grocery,114,183575.55,12754.53,6.95,48
+PROD10539,"Bhat, Pro Travel Bag",Bags,52,52054.75,12370.95,23.77,23
+PROD10384,Gupta-Kumar Signature Non-Fiction,Books,360,168145.15,12351.550000000001,7.35,161
+PROD10359,"Solanki, Signature Snack",Grocery,151,133400.45,12324.119999999999,9.24,63
+PROD10437,"Nair, Advanced Dairy",Grocery,996,165339.9,12214.86,7.39,447
+PROD10364,Sarin Signature Oral Care,Personal Care,194,65013.0,11843.42,18.22,87
+PROD10009,Kapoor Pro Men's Bottomwear,Fashion,82,40575.45,11678.65,28.78,37
+PROD10353,"Choudhury, Deluxe Bath & Body",Personal Care,208,59888.4,11592.880000000001,19.36,87
+PROD10248,Salvi Advanced Dinnerware,Home & Kitchen,328,66494.15,11468.87,17.25,145
+PROD10206,Bajwa Ultra Grooming,Personal Care,62,51812.55,11056.85,21.34,26
+PROD10385,Narayanan Everyday Snack,Grocery,762,277273.5,10489.68,3.78,346
+PROD10121,Shanker-Dhar Basic Charger,Mobile Accessories,110,51921.0,10411.4,20.05,42
+PROD10278,Mangal-Sampath Premium Snack,Grocery,188,171084.0,10298.88,6.02,81
+PROD10020,Bhatti-Kakar Ultra Non-Fiction,Books,402,76208.0,10275.98,13.48,170
+PROD10290,Mangal-Sampath Classic Comic,Books,221,72205.7,10217.41,14.15,94
+PROD10222,"Lalla, Deluxe Women's Ethnic Wear",Fashion,96,31429.649999999998,9951.57,31.66,37
+PROD10307,Gandhi-Lanka Ultra Screen Guard,Mobile Accessories,38,42195.75,9919.31,23.51,17
+PROD10105,"Ahluwalia, Signature Action Figure",Toys,132,41358.6,9918.84,23.98,61
+PROD10277,"Bhargava, Smart Air Conditioner",Appliances,99,336816.5,9643.28,2.86,43
+PROD10110,Iyengar Smart Phone Case,Mobile Accessories,271,50578.5,9641.24,19.06,127
+PROD10540,Rai Everyday Soft Toy,Toys,311,54171.0,9638.91,17.79,130
+PROD10389,Gola Smart Charger,Mobile Accessories,322,55719.0,9531.32,17.11,149
+PROD10475,"Konda, Classic Notebook",Stationery,108,51164.4,9456.96,18.48,44
+PROD10309,"Sen, Pro Snack",Grocery,245,80933.8,9266.4,11.45,97
+PROD10482,"Mital, Classic Art Supplie",Stationery,403,71681.0,9224.06,12.87,165
+PROD10291,"Rastogi, Compact Dinnerware",Home & Kitchen,283,82744.2,9223.63,11.15,120
+PROD10321,"Sen, Signature Grooming",Personal Care,40,43476.3,9157.5,21.06,20
+PROD10373,"Khanna, Advanced Skincare",Beauty,182,28713.6,9124.94,31.78,80
+PROD10405,Dutta Classic Academic,Books,516,98413.7,8918.66,9.06,219
+PROD10178,Zacharia Advanced Car Care,Automotive Accessories,144,146113.3,8900.02,6.09,64
+PROD10068,Amble Classic Snack,Grocery,117,79815.2,8862.89,11.1,48
+PROD10234,"Bhagat, Smart Bath & Body",Personal Care,232,43866.9,8626.1,19.66,106
+PROD10340,Upadhyay Premium Fragrance,Beauty,124,35029.5,8581.539999999999,24.5,53
+PROD10159,"Yohannan, Ultra Screen Guard",Mobile Accessories,63,36791.4,8185.62,22.25,26
+PROD10244,"Virk, Premium Grooming",Personal Care,248,32396.25,8136.89,25.12,100
+PROD10114,Handa Pro Filing & Storage,Office Supplies,169,72742.5,8115.21,11.16,74
+PROD10344,Amble Classic Supplement,Health & Wellness,229,36343.8,7943.22,21.86,99
+PROD10090,"Lanka, Everyday Office Stationery",Stationery,86,66033.0,7703.5,11.67,36
+PROD10407,Naik Essential Sandals & Flip Flop,Footwear,57,26944.5,7512.63,27.88,22
+PROD10398,"Lalla, Signature Comic",Books,212,49967.55,7470.03,14.95,98
+PROD10338,Varma-Nayak Pro Bath & Body,Personal Care,142,38210.6,7380.98,19.32,60
+PROD10532,Dave Smart Screen Guard,Mobile Accessories,144,27759.6,7272.72,26.2,61
+PROD10427,Kala-Vaidya Ultra Phone Case,Mobile Accessories,121,27523.6,7159.3,26.01,60
+PROD10096,Gala Essential Makeup,Beauty,88,22818.0,7025.52,30.79,44
+PROD10223,Grewal Essential Bath & Body,Personal Care,157,32066.6,6808.4400000000005,21.23,63
+PROD10334,Mody-Kari Ultra Packaged Food,Grocery,136,119105.0,6616.679999999999,5.56,64
+PROD10546,Wali-Nadig Compact Staple,Grocery,196,81180.75,6598.83,8.13,80
+PROD10095,"Lanka, Pro Packaged Food",Grocery,496,371509.6,6557.759999999999,1.77,209
+PROD10079,"Krish, Smart Cookware",Home & Kitchen,245,50670.0,6180.45,12.2,111
+PROD10029,"Sami, Smart Printer",Office Supplies,49,28256.0,6056.55,21.43,18
+PROD10213,"Lanka, Essential Cable",Mobile Accessories,91,26492.8,6029.63,22.76,34
+PROD10507,"Lanka, Compact Packaged Food",Grocery,346,287715.2,5984.7,2.08,146
+PROD10300,Keer Classic Oral Care,Personal Care,107,30874.8,5934.17,19.22,51
+PROD10393,Shanker-Dhar Essential Dairy,Grocery,1406,121619.5,5765.1,4.74,602
+PROD10522,Kala-Rattan Classic Dairy,Grocery,421,120217.35,5734.82,4.77,183
+PROD10480,"Sane, Smart Supplement",Health & Wellness,154,28283.85,5611.97,19.84,69
+PROD10274,Borra Basic Sandals & Flip Flop,Footwear,58,23547.4,5605.68,23.81,25
+PROD10426,D’Alia-Chhabra Everyday Cable,Mobile Accessories,46,27036.75,5565.79,20.59,22
+PROD10534,"Yadav, Deluxe Staple",Grocery,242,49109.6,4767.9400000000005,9.71,108
+PROD10139,"Mital, Compact Supplement",Health & Wellness,91,31850.0,4767.49,14.97,35
+PROD10260,"Sunder, Classic Bedding",Home & Kitchen,158,27035.0,4693.8,17.36,65
+PROD10523,"Bala, Smart Home Decor",Home & Kitchen,60,50045.5,4690.3,9.37,28
+PROD10217,Bajwa Pro Snack,Grocery,448,69900.3,4684.9400000000005,6.7,183
+PROD10519,Iyengar Classic Oral Care,Personal Care,179,20036.25,4504.42,22.48,75
+PROD10538,Sabharwal-Kothari Advanced Comic,Books,442,99608.6,4499.04,4.52,203
+PROD10456,Salvi Deluxe Supplement,Health & Wellness,121,21823.0,4372.38,20.04,57
+PROD10190,Kar-Issac Essential Staple,Grocery,156,43819.2,4185.84,9.55,64
+PROD10360,Narayanan Ultra Dairy,Grocery,307,54298.0,4066.6600000000003,7.49,131
+PROD10296,"Boase, Signature Medical Device",Health & Wellness,104,18943.05,3843.29,20.29,40
+PROD10027,Mallick Advanced Power Bank,Mobile Accessories,89,31065.3,3769.0,12.13,41
+PROD10516,Sarin Compact Oral Care,Personal Care,91,13036.8,3647.42,27.98,41
+PROD10276,Bhatti-Kakar Essential Ayurveda,Health & Wellness,40,19037.2,3525.6,18.52,20
+PROD10240,Gupta-Chandra Classic Filing & Storage,Office Supplies,163,33853.2,3515.64,10.38,70
+PROD10000,Sen Basic Staple,Grocery,246,46214.3,3439.82,7.44,109
+PROD10243,Palla Classic Power Bank,Mobile Accessories,40,15439.6,3291.2,21.32,20
+PROD10324,"Ray, Advanced Packaged Food",Grocery,496,43348.5,3251.86,7.5,212
+PROD10424,Vaidya-D’Alia Classic Beverage,Grocery,457,63329.6,3215.82,5.08,203
+PROD10088,Kala-Vaidya Premium Staple,Grocery,434,221960.95,2816.9900000000002,1.27,180
+PROD10238,"Kade, Basic Dairy",Grocery,220,249594.0,2745.2,1.1,100
+PROD10430,"Lala, Deluxe Medical Device",Health & Wellness,60,12621.6,2568.0,20.35,26
+PROD10375,"Ray, Classic Cookware",Home & Kitchen,124,22933.05,2445.77,10.66,47
+PROD10266,Palla Everyday Packaged Food,Grocery,876,38196.25,2429.17,6.36,379
+PROD10074,"More, Essential Supplement",Health & Wellness,72,14306.0,2366.24,16.54,34
+PROD10198,"Solanki, Deluxe Dairy",Grocery,383,127746.5,2206.7599999999998,1.73,173
+PROD10056,"Sur, Essential Pet Accessorie",Pet Supplies,150,24437.8,2153.8,8.81,65
+PROD10347,"Murthy, Basic Beverage",Grocery,847,111370.5,2124.44,1.91,371
+PROD10377,Ramakrishnan Premium Pens & Pencil,Stationery,142,9856.4,1972.56,20.01,54
+PROD10201,Sood Compact Headphone,Electronics,263,1557581.5,1421.0199999999968,0.09,117
+PROD10471,Mutti Smart Children's Book,Books,473,40597.0,1366.3799999999999,3.37,206
+PROD10319,"Bhargava, Advanced Staple",Grocery,206,17998.5,1232.1599999999999,6.85,88
+PROD10241,Thaman-Sandhu Classic Phone Case,Mobile Accessories,48,6386.4,1040.16,16.29,20
+PROD10288,Kohli-Divan Advanced Printer,Office Supplies,150,18001.2,910.2,5.06,63
+PROD10075,"Lanka, Essential Beverage",Grocery,106,6660.5,569.74,8.55,47
+PROD10082,"Baral, Classic Bath & Body",Personal Care,30,3254.55,568.05,17.45,14
+PROD10156,Shanker-Dhar Signature Staple,Grocery,39,3095.55,128.43,4.15,18
+PROD10391,Roy-Sibal Everyday Dairy,Grocery,75,3312.25,98.50000000000001,2.97,35
+PROD10529,Karpe Smart Beverage,Grocery,321,34005.6,40.59000000000001,0.12,138
+PROD10014,Handa Premium Packaged Food,Grocery,530,22925.5,-92.3999999999999,-0.4,231
+PROD10008,Sabharwal-Kothari Signature Snack,Grocery,71,5433.75,-157.5,-2.9,30
+PROD10086,Sankar Classic Dairy,Grocery,624,43381.6,-179.84000000000003,-0.41,263
+PROD10137,Chanda Smart Beverage,Grocery,244,62980.5,-303.34,-0.48,108
+PROD10230,"Sampath, Premium Snack",Grocery,1118,96658.0,-417.93999999999994,-0.43,495
+PROD10533,"Yadav, Essential Headphone",Electronics,120,709796.25,-622.9500000000005,-0.09,56
+PROD10455,Karpe Signature Packaged Food,Grocery,803,167858.4,-683.2700000000003,-0.41,338
+PROD10204,Dara-Kota Classic Snack,Grocery,156,69170.4,-965.6400000000001,-1.4,67
+PROD10428,Setty Ultra Packaged Food,Grocery,199,16741.5,-975.47,-5.83,81
+PROD10530,Pant-Kadakia Compact Large Appliance,Appliances,40,105765.2,-2064.8,-1.95,16
+PROD10252,Madan-Kanda Deluxe Speaker,Electronics,508,6197452.8,-9778.880000000005,-0.16,214
+PROD10113,"Nagy, Essential Smartphone",Electronics,117,1084326.75,-10052.640000000003,-0.93,50
+PROD10408,Kala-Vaidya Smart Snack,Grocery,1216,996700.7999999999,-11813.120000000003,-1.19,523
+PROD10179,Chander Compact Smartphone,Electronics,841,2886635.7,-20987.239999999994,-0.73,365
+PROD10492,Khatri-Bhardwaj Pro Smartphone,Electronics,158,1946647.5,-25574.860000000008,-1.31,69
+PROD10350,"Mistry, Essential Large Appliance",Appliances,137,635358.1,-27615.04,-4.35,55
+PROD10043,Bajwa Compact Camera,Electronics,238,994244.4,-35836.26,-3.6,98
+PROD10531,"Yohannan, Compact Tablet",Electronics,1007,2734211.5,-52852.33,-1.93,435
+PROD10355,Memon Everyday Fans & Cooler,Appliances,1568,8056452.6,-63921.47999999998,-0.79,659
+PROD10180,"Nair, Essential Air Conditioner",Appliances,652,4425644.4,-73481.59999999999,-1.66,288
+PROD10466,"Krish, Classic Camera",Electronics,530,2881109.4,-103416.0,-3.59,224
+PROD10034,Apte-Contractor Deluxe Smartwatche,Electronics,348,5121785.35,-169175.33,-3.3,150
+PROD10517,"Mital, Classic Speaker",Electronics,266,3966498.9,-238242.9,-6.01,105
+PROD10176,Gola Advanced Smartwatche,Electronics,2576,17443754.1,-309239.34,-1.77,1109
+PROD10063,Dara-Kota Compact Smartwatche,Electronics,316,8000586.75,-337689.45,-4.22,133
+PROD10182,Sen Premium Laptop,Electronics,337,8092214.9,-346490.89,-4.28,155
+PROD10152,Behl-Chanda Advanced Camera,Electronics,4331,15512455.2,-745079.36,-4.8,1880
+PROD10306,Handa Advanced Laptop,Electronics,647,43156934.1,-1469865.02,-3.41,276
+PROD10421,Mody-Kari Basic Smartphone,Electronics,1052,40629902.1,-1516205.58,-3.73,466
+PROD10072,"Boase, Essential Tablet",Electronics,2163,28979074.3,-1523270.51,-5.26,910
+PROD10501,"Loke, Deluxe Smartphone",Electronics,826,33030018.0,-1655068.38,-5.01,363
+PROD10445,Kala-Vaidya Deluxe Laptop,Electronics,1122,58429458.15,-2577687.3899999997,-4.41,486

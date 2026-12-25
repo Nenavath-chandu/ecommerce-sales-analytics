@@ -1,0 +1,38 @@
+name: Data and SQL checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_ROOT_PASSWORD: ci_only_password
+          MYSQL_ROOT_HOST: "%"
+        ports:
+          - 3306:3306
+        options: >-
+          --health-cmd="mysqladmin ping -h localhost -pci_only_password"
+          --health-interval=10s --health-timeout=5s --health-retries=15
+    env:
+      MYSQL_HOST: 127.0.0.1
+      MYSQL_USER: root
+      MYSQL_PASSWORD: ci_only_password
+      MYSQL_DATABASE: ecommerce_sales_portfolio
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover -s tests
+      - run: node tests/dashboard_smoke.js
+      - run: python -m tests.make_fixture test-output/raw
+      - run: python -m src.pipeline --source test-output/raw --out test-output/exports
+      - run: python -m src.pipeline --source test-output/raw --out test-output/exports --replace
+      - run: python -c "import json; x=json.load(open('test-output/exports/snapshot.json')); assert x['datasets']['01_executive_kpis'][0]['item_sales']==300"

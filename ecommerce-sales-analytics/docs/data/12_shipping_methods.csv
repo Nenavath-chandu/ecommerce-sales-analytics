@@ -1,0 +1,6 @@
+shipping_method,completed_shipments,delayed_shipments,delay_pct,avg_transit_days
+Same-Day,4350,2504,57.56,0.82
+Standard,39219,21519,54.87,4.77
+Express,17662,7023,39.76,2.29
+Economy/Surface,13004,4975,38.26,7.74
+Next-Day,13125,1427,10.87,1.8

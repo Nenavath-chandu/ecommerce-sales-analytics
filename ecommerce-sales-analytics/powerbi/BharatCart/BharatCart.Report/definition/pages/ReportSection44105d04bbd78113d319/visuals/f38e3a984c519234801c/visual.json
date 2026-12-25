@@ -1,0 +1,79 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "f38e3a984c519234801c",
+  "position": {
+    "x": 645,
+    "y": 415,
+    "z": 6000,
+    "width": 610,
+    "height": 285,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Reviews"
+                    }
+                  },
+                  "Property": "delivery_group"
+                }
+              },
+              "queryRef": "Reviews.delivery_group",
+              "nativeQueryRef": "delivery_group",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Reviews"
+                    }
+                  },
+                  "Property": "Mean Rating"
+                }
+              },
+              "queryRef": "Reviews.Mean Rating",
+              "nativeQueryRef": "Mean Rating",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Verified review order mean by delivery outcome'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

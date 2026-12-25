@@ -1,0 +1,2 @@
+total_orders,delivered_orders,delivered_order_value,cancelled_orders,returned_orders,item_sales,gross_profit,units,purchasing_customers,repeat_customers,gross_collections,refunds,net_collections,payment_fees,completed_shipments,delayed_shipments,registered_customers,aov,gross_margin_pct,repeat_customer_pct,delay_pct
+100000,80679,2084309803.3,8073,6681,1984905302.15,158628938.94,472749,21849,17096,2391049619.92,268740811.64,2122308808.28,7965496.29,87360,37448,25000,25834.6,7.99,78.25,42.87

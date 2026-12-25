@@ -1,0 +1,6 @@
+order_status,order_records,recorded_order_value
+Delivered,80679,2084309803.3
+Cancelled,8073,202633482.5
+Returned,6681,169868959.35
+Failed,2880,71814612.46
+Processing,1687,43965510.96

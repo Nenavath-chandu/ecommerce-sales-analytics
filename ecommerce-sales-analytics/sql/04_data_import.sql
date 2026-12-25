@@ -1,0 +1,7 @@
+-- The actual automated import uses parameterized CSV batches in src/pipeline.py.
+-- Optional Workbench example (trusted local server, adjust path):
+-- LOAD DATA LOCAL INFILE 'C:/path/to/customers.csv'
+-- INTO TABLE stg_customers CHARACTER SET utf8mb4
+-- FIELDS TERMINATED BY ',' OPTIONALLY ENCLOSED BY '"' ESCAPED BY '"'
+-- LINES TERMINATED BY '\n' IGNORE 1 LINES;
+-- Do not run this on top of the Python import. Check row counts and warnings.

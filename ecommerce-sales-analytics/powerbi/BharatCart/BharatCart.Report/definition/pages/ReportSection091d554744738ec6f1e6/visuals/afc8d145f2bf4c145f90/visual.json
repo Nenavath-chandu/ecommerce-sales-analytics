@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "afc8d145f2bf4c145f90",
+  "position": {
+    "x": 505,
+    "y": 12,
+    "z": 2000,
+    "width": 240,
+    "height": 98,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Monthly"
+                    }
+                  },
+                  "Property": "Gross Profit Cr"
+                }
+              },
+              "queryRef": "Monthly.Gross Profit Cr",
+              "nativeQueryRef": "Gross Profit Cr",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Gross Profit Cr'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

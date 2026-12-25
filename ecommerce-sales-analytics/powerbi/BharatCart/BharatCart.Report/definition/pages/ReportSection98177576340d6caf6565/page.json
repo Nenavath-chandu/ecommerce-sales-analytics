@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "ReportSection98177576340d6caf6565",
+  "displayName": "02 Customers | Full-history snapshot",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280
+}

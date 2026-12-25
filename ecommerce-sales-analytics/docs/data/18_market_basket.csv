@@ -1,0 +1,214 @@
+category_a,category_b,pair_orders,orders_a,orders_b,support_pct,confidence_a_to_b_pct,lift
+Automotive Accessories,Stationery,128,1115,7699,0.16,11.48,1.203
+Furniture,Watches,60,2867,1709,0.07,2.09,0.988
+Automotive Accessories,Sports,60,1115,4550,0.07,5.38,0.954
+Appliances,Office Supplies,157,11842,1141,0.19,1.33,0.937
+Baby Care,Personal Care,234,2792,7221,0.29,8.38,0.936
+Beauty,Office Supplies,104,7856,1141,0.13,1.32,0.936
+Baby Care,Stationery,248,2792,7699,0.31,8.88,0.931
+Musical Instruments,Toys,151,1371,9572,0.19,11.01,0.928
+Baby Care,Sports,145,2792,4550,0.18,5.19,0.921
+Mobile Accessories,Sports,336,6476,4550,0.42,5.19,0.92
+Automotive Accessories,Bags,124,1115,9909,0.15,11.12,0.905
+Musical Instruments,Personal Care,111,1371,7221,0.14,8.1,0.905
+Mobile Accessories,Pet Supplies,144,6476,2000,0.18,2.22,0.897
+Health & Wellness,Mobile Accessories,852,11918,6476,1.06,7.15,0.891
+Automotive Accessories,Home & Kitchen,234,1115,19006,0.29,20.99,0.891
+Bags,Fashion,3179,9909,29098,3.94,32.08,0.89
+Appliances,Grocery,1538,11842,11777,1.91,12.99,0.89
+Books,Furniture,318,10079,2867,0.39,3.16,0.888
+Electronics,Sports,931,18621,4550,1.15,5.0,0.887
+Appliances,Personal Care,939,11842,7221,1.16,7.93,0.886
+Office Supplies,Toys,120,1141,9572,0.15,10.52,0.886
+Furniture,Toys,301,2867,9572,0.37,10.5,0.885
+Personal Care,Pet Supplies,158,7221,2000,0.2,2.19,0.883
+Mobile Accessories,Watches,121,6476,1709,0.15,1.87,0.882
+Office Supplies,Personal Care,90,1141,7221,0.11,7.89,0.881
+Pet Supplies,Stationery,168,2000,7699,0.21,8.4,0.88
+Pet Supplies,Sports,99,2000,4550,0.12,4.95,0.878
+Baby Care,Fashion,883,2792,29098,1.09,31.63,0.877
+Electronics,Fashion,5879,18621,29098,7.29,31.57,0.875
+Footwear,Mobile Accessories,753,10719,6476,0.93,7.02,0.875
+Electronics,Furniture,578,18621,2867,0.72,3.1,0.873
+Appliances,Watches,219,11842,1709,0.27,1.85,0.873
+Fashion,Office Supplies,359,29098,1141,0.44,1.23,0.872
+Beauty,Toys,812,7856,9572,1.01,10.34,0.871
+Fashion,Toys,3003,29098,9572,3.72,10.32,0.87
+Home & Kitchen,Stationery,1576,19006,7699,1.95,8.29,0.869
+Personal Care,Stationery,599,7221,7699,0.74,8.3,0.869
+Books,Sports,494,10079,4550,0.61,4.9,0.869
+Baby Care,Books,303,2792,10079,0.38,10.85,0.869
+Health & Wellness,Personal Care,926,11918,7221,1.15,7.77,0.868
+Appliances,Sports,580,11842,4550,0.72,4.9,0.868
+Health & Wellness,Home & Kitchen,2434,11918,19006,3.02,20.42,0.867
+Electronics,Pet Supplies,400,18621,2000,0.5,2.15,0.867
+Fashion,Furniture,895,29098,2867,1.11,3.08,0.866
+Baby Care,Electronics,558,2792,18621,0.69,19.99,0.866
+Electronics,Musical Instruments,274,18621,1371,0.34,1.47,0.866
+Beauty,Home & Kitchen,1600,7856,19006,1.98,20.37,0.865
+Automotive Accessories,Fashion,348,1115,29098,0.43,31.21,0.865
+Bags,Home & Kitchen,2018,9909,19006,2.5,20.37,0.864
+Fashion,Pet Supplies,623,29098,2000,0.77,2.14,0.864
+Fashion,Health & Wellness,3708,29098,11918,4.6,12.74,0.863
+Appliances,Toys,1213,11842,9572,1.5,10.24,0.863
+Fashion,Watches,532,29098,1709,0.66,1.83,0.863
+Beauty,Fashion,2443,7856,29098,3.03,31.1,0.862
+Books,Home & Kitchen,2044,10079,19006,2.53,20.28,0.861
+Electronics,Personal Care,1435,18621,7221,1.78,7.71,0.861
+Furniture,Personal Care,221,2867,7221,0.27,7.71,0.861
+Appliances,Mobile Accessories,817,11842,6476,1.01,6.9,0.86
+Health & Wellness,Pet Supplies,254,11918,2000,0.31,2.13,0.86
+Books,Health & Wellness,1279,10079,11918,1.59,12.69,0.859
+Home & Kitchen,Sports,921,19006,4550,1.14,4.85,0.859
+Personal Care,Toys,736,7221,9572,0.91,10.19,0.859
+Electronics,Watches,339,18621,1709,0.42,1.82,0.859
+Books,Fashion,3118,10079,29098,3.86,30.94,0.858
+Sports,Toys,463,4550,9572,0.57,10.18,0.858
+Electronics,Home & Kitchen,3750,18621,19006,4.65,20.14,0.855
+Appliances,Electronics,2338,11842,18621,2.9,19.74,0.855
+Appliances,Health & Wellness,1496,11842,11918,1.85,12.63,0.855
+Grocery,Toys,1194,11777,9572,1.48,10.14,0.855
+Furniture,Stationery,234,2867,7699,0.29,8.16,0.855
+Bags,Pet Supplies,210,9909,2000,0.26,2.12,0.855
+Footwear,Health & Wellness,1353,10719,11918,1.68,12.62,0.854
+Furniture,Home & Kitchen,577,2867,19006,0.72,20.13,0.854
+Baby Care,Bags,293,2792,9909,0.36,10.49,0.854
+Footwear,Pet Supplies,227,10719,2000,0.28,2.12,0.854
+Mobile Accessories,Musical Instruments,94,6476,1371,0.12,1.45,0.854
+Fashion,Footwear,3297,29098,10719,4.09,11.33,0.853
+Electronics,Health & Wellness,2346,18621,11918,2.91,12.6,0.853
+Electronics,Grocery,2319,18621,11777,2.87,12.45,0.853
+Baby Care,Beauty,232,2792,7856,0.29,8.31,0.853
+Fashion,Grocery,3619,29098,11777,4.49,12.44,0.852
+Appliances,Books,1261,11842,10079,1.56,10.65,0.852
+Bags,Grocery,1232,9909,11777,1.53,12.43,0.852
+Appliances,Pet Supplies,250,11842,2000,0.31,2.11,0.852
+Electronics,Footwear,2106,18621,10719,2.61,11.31,0.851
+Home & Kitchen,Personal Care,1448,19006,7221,1.79,7.62,0.851
+Bags,Mobile Accessories,677,9909,6476,0.84,6.83,0.851
+Beauty,Electronics,1542,7856,18621,1.91,19.63,0.85
+Fashion,Musical Instruments,420,29098,1371,0.52,1.44,0.849
+Appliances,Automotive Accessories,139,11842,1115,0.17,1.17,0.849
+Bags,Office Supplies,119,9909,1141,0.15,1.2,0.849
+Fashion,Home & Kitchen,5815,29098,19006,7.21,19.98,0.848
+Health & Wellness,Watches,214,11918,1709,0.27,1.8,0.848
+Books,Pet Supplies,212,10079,2000,0.26,2.1,0.848
+Bags,Watches,178,9909,1709,0.22,1.8,0.848
+Beauty,Footwear,884,7856,10719,1.1,11.25,0.847
+Personal Care,Sports,345,7221,4550,0.43,4.78,0.847
+Books,Footwear,1133,10079,10719,1.4,11.24,0.846
+Grocery,Personal Care,892,11777,7221,1.11,7.57,0.846
+Beauty,Books,830,7856,10079,1.03,10.57,0.846
+Grocery,Mobile Accessories,800,11777,6476,0.99,6.79,0.846
+Home & Kitchen,Toys,1906,19006,9572,2.36,10.03,0.845
+Appliances,Stationery,955,11842,7699,1.18,8.06,0.845
+Bags,Sports,472,9909,4550,0.59,4.76,0.845
+Electronics,Mobile Accessories,1261,18621,6476,1.56,6.77,0.844
+Appliances,Fashion,3599,11842,29098,4.46,30.39,0.843
+Fashion,Stationery,2342,29098,7699,2.9,8.05,0.843
+Fashion,Mobile Accessories,1970,29098,6476,2.44,6.77,0.843
+Home & Kitchen,Mobile Accessories,1286,19006,6476,1.59,6.77,0.843
+Automotive Accessories,Personal Care,84,1115,7221,0.1,7.53,0.842
+Fashion,Sports,1380,29098,4550,1.71,4.74,0.841
+Health & Wellness,Stationery,957,11918,7699,1.19,8.03,0.841
+Furniture,Sports,136,2867,4550,0.17,4.74,0.841
+Appliances,Home & Kitchen,2343,11842,19006,2.9,19.79,0.84
+Footwear,Toys,1068,10719,9572,1.32,9.96,0.84
+Home & Kitchen,Watches,338,19006,1709,0.42,1.78,0.84
+Stationery,Watches,137,7699,1709,0.17,1.78,0.84
+Home & Kitchen,Musical Instruments,271,19006,1371,0.34,1.43,0.839
+Automotive Accessories,Health & Wellness,138,1115,11918,0.17,12.38,0.838
+Automotive Accessories,Mobile Accessories,75,1115,6476,0.09,6.73,0.838
+Footwear,Home & Kitchen,2114,10719,19006,2.62,19.72,0.837
+Books,Electronics,1947,10079,18621,2.41,19.32,0.837
+Grocery,Health & Wellness,1457,11777,11918,1.81,12.37,0.837
+Grocery,Sports,556,11777,4550,0.69,4.72,0.837
+Footwear,Sports,506,10719,4550,0.63,4.72,0.837
+Mobile Accessories,Personal Care,485,6476,7221,0.6,7.49,0.837
+Fashion,Personal Care,2175,29098,7221,2.7,7.47,0.835
+Beauty,Grocery,958,7856,11777,1.19,12.19,0.835
+Books,Office Supplies,119,10079,1141,0.15,1.18,0.835
+Beauty,Health & Wellness,968,7856,11918,1.2,12.32,0.834
+Bags,Electronics,1905,9909,18621,2.36,19.22,0.833
+Appliances,Footwear,1311,11842,10719,1.62,11.07,0.833
+Musical Instruments,Stationery,109,1371,7699,0.14,7.95,0.833
+Bags,Stationery,787,9909,7699,0.98,7.94,0.832
+Beauty,Furniture,232,7856,2867,0.29,2.95,0.831
+Baby Care,Footwear,308,2792,10719,0.38,11.03,0.83
+Furniture,Pet Supplies,59,2867,2000,0.07,2.06,0.83
+Books,Mobile Accessories,671,10079,6476,0.83,6.66,0.829
+Grocery,Musical Instruments,166,11777,1371,0.21,1.41,0.829
+Automotive Accessories,Beauty,90,1115,7856,0.11,8.07,0.829
+Footwear,Stationery,847,10719,7699,1.05,7.9,0.828
+Health & Wellness,Toys,1169,11918,9572,1.45,9.81,0.827
+Beauty,Stationery,619,7856,7699,0.77,7.88,0.826
+Home & Kitchen,Pet Supplies,389,19006,2000,0.48,2.05,0.826
+Books,Toys,987,10079,9572,1.22,9.79,0.825
+Baby Care,Mobile Accessories,185,2792,6476,0.23,6.63,0.825
+Health & Wellness,Office Supplies,139,11918,1141,0.17,1.17,0.825
+Grocery,Stationery,926,11777,7699,1.15,7.86,0.824
+Furniture,Grocery,345,2867,11777,0.43,12.03,0.824
+Baby Care,Health & Wellness,340,2792,11918,0.42,12.18,0.824
+Electronics,Stationery,1463,18621,7699,1.81,7.86,0.823
+Books,Grocery,1209,10079,11777,1.5,12.0,0.822
+Sports,Stationery,357,4550,7699,0.44,7.85,0.822
+Pet Supplies,Toys,195,2000,9572,0.24,9.75,0.822
+Grocery,Home & Kitchen,2277,11777,19006,2.82,19.33,0.821
+Electronics,Toys,1814,18621,9572,2.25,9.74,0.821
+Footwear,Grocery,1285,10719,11777,1.59,11.99,0.821
+Stationery,Toys,749,7699,9572,0.93,9.73,0.82
+Beauty,Personal Care,576,7856,7221,0.71,7.33,0.819
+Home & Kitchen,Office Supplies,220,19006,1141,0.27,1.16,0.818
+Bags,Beauty,788,9909,7856,0.98,7.95,0.817
+Personal Care,Watches,125,7221,1709,0.15,1.73,0.817
+Baby Care,Furniture,81,2792,2867,0.1,2.9,0.816
+Bags,Health & Wellness,1193,9909,11918,1.48,12.04,0.815
+Bags,Footwear,1073,9909,10719,1.33,10.83,0.815
+Appliances,Furniture,343,11842,2867,0.43,2.9,0.815
+Mobile Accessories,Stationery,503,6476,7699,0.62,7.77,0.814
+Appliances,Baby Care,333,11842,2792,0.41,2.81,0.813
+Footwear,Musical Instruments,148,10719,1371,0.18,1.38,0.813
+Bags,Books,1001,9909,10079,1.24,10.1,0.809
+Books,Stationery,778,10079,7699,0.96,7.72,0.809
+Beauty,Mobile Accessories,510,7856,6476,0.63,6.49,0.809
+Books,Personal Care,729,10079,7221,0.9,7.23,0.808
+Grocery,Pet Supplies,236,11777,2000,0.29,2.0,0.808
+Office Supplies,Sports,52,1141,4550,0.06,4.56,0.808
+Baby Care,Home & Kitchen,531,2792,19006,0.66,19.02,0.807
+Baby Care,Grocery,329,2792,11777,0.41,11.78,0.807
+Health & Wellness,Sports,541,11918,4550,0.67,4.54,0.805
+Furniture,Health & Wellness,341,2867,11918,0.42,11.89,0.805
+Toys,Watches,163,9572,1709,0.2,1.7,0.804
+Appliances,Bags,1166,11842,9909,1.45,9.85,0.802
+Footwear,Furniture,305,10719,2867,0.38,2.85,0.801
+Automotive Accessories,Toys,106,1115,9572,0.13,9.51,0.801
+Health & Wellness,Musical Instruments,162,11918,1371,0.2,1.36,0.8
+Mobile Accessories,Office Supplies,73,6476,1141,0.09,1.13,0.797
+Bags,Furniture,280,9909,2867,0.35,2.83,0.795
+Furniture,Mobile Accessories,183,2867,6476,0.23,6.38,0.795
+Bags,Toys,933,9909,9572,1.16,9.42,0.794
+Appliances,Beauty,911,11842,7856,1.13,7.69,0.79
+Mobile Accessories,Toys,607,6476,9572,0.75,9.37,0.79
+Footwear,Personal Care,756,10719,7221,0.94,7.05,0.788
+Bags,Personal Care,696,9909,7221,0.86,7.02,0.785
+Automotive Accessories,Footwear,116,1115,10719,0.14,10.4,0.783
+Electronics,Office Supplies,206,18621,1141,0.26,1.11,0.782
+Grocery,Watches,195,11777,1709,0.24,1.66,0.782
+Books,Musical Instruments,134,10079,1371,0.17,1.33,0.782
+Beauty,Sports,345,7856,4550,0.43,4.39,0.779
+Beauty,Musical Instruments,104,7856,1371,0.13,1.32,0.779
+Grocery,Office Supplies,126,11777,1141,0.16,1.07,0.757
+Bags,Musical Instruments,127,9909,1371,0.16,1.28,0.754
+Office Supplies,Stationery,82,1141,7699,0.1,7.19,0.753
+Appliances,Musical Instruments,151,11842,1371,0.19,1.28,0.75
+Automotive Accessories,Books,104,1115,10079,0.13,9.33,0.747
+Books,Watches,158,10079,1709,0.2,1.57,0.74
+Automotive Accessories,Electronics,190,1115,18621,0.24,17.04,0.738
+Musical Instruments,Sports,57,1371,4550,0.07,4.16,0.737
+Beauty,Pet Supplies,143,7856,2000,0.18,1.82,0.734
+Footwear,Office Supplies,110,10719,1141,0.14,1.03,0.726
+Automotive Accessories,Grocery,118,1115,11777,0.15,10.58,0.725
+Baby Care,Toys,238,2792,9572,0.29,8.52,0.718
+Beauty,Watches,118,7856,1709,0.15,1.5,0.709
+Sports,Watches,67,4550,1709,0.08,1.47,0.695
+Footwear,Watches,152,10719,1709,0.19,1.42,0.669

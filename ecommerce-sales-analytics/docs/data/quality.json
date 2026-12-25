@@ -1,0 +1,77 @@
+[
+  {
+    "check_name": "order_subtotal_reconciliation",
+    "violations": 0,
+    "severity": "error"
+  },
+  {
+    "check_name": "line_profit_reconciliation",
+    "violations": 0,
+    "severity": "error"
+  },
+  {
+    "check_name": "line_sales_reconciliation",
+    "violations": 0,
+    "severity": "error"
+  },
+  {
+    "check_name": "order_total_reconciliation",
+    "violations": 0,
+    "severity": "error"
+  },
+  {
+    "check_name": "payment_missing",
+    "violations": 0,
+    "severity": "error"
+  },
+  {
+    "check_name": "refund_exceeds_payment",
+    "violations": 0,
+    "severity": "error"
+  },
+  {
+    "check_name": "paid_exceeds_order",
+    "violations": 0,
+    "severity": "error"
+  },
+  {
+    "check_name": "shipment_date_sequence",
+    "violations": 0,
+    "severity": "error"
+  },
+  {
+    "check_name": "delay_flag_mismatch",
+    "violations": 0,
+    "severity": "error"
+  },
+  {
+    "check_name": "warning_recorded_duration_mismatch",
+    "violations": 910,
+    "severity": "warning"
+  },
+  {
+    "check_name": "return_customer_mismatch",
+    "violations": 0,
+    "severity": "error"
+  },
+  {
+    "check_name": "review_customer_mismatch",
+    "violations": 0,
+    "severity": "error"
+  },
+  {
+    "check_name": "warning_return_event_nonfulfilled_order",
+    "violations": 409,
+    "severity": "warning"
+  },
+  {
+    "check_name": "warning_completed_item_refund_no_payment_refund",
+    "violations": 1913,
+    "severity": "warning"
+  },
+  {
+    "check_name": "warning_item_before_catalogue_launch",
+    "violations": 99512,
+    "severity": "warning"
+  }
+]

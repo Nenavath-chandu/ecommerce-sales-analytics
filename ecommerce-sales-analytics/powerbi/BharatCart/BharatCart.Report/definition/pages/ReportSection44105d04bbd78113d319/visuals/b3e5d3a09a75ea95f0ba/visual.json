@@ -1,0 +1,79 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "b3e5d3a09a75ea95f0ba",
+  "position": {
+    "x": 20,
+    "y": 415,
+    "z": 5000,
+    "width": 610,
+    "height": 285,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ReturnReasons"
+                    }
+                  },
+                  "Property": "return_reason"
+                }
+              },
+              "queryRef": "ReturnReasons.return_reason",
+              "nativeQueryRef": "return_reason",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ReturnReasons"
+                    }
+                  },
+                  "Property": "Return Requests"
+                }
+              },
+              "queryRef": "ReturnReasons.Return Requests",
+              "nativeQueryRef": "Return Requests",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Item return reasons'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

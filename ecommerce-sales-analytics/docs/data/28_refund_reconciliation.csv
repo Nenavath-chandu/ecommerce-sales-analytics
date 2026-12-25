@@ -1,0 +1,6 @@
+order_status,orders,payment_refunds,completed_item_refunds,scope_difference
+Cancelled,8073,98871852.29,2179381.65,96692470.64
+Delivered,80679,0.0,19501840.35,-19501840.35
+Failed,2880,0.0,497534.45,-497534.45
+Processing,1687,0.0,191901.9,-191901.9
+Returned,6681,169868959.35,65457599.35,104411360.0

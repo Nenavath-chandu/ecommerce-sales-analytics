@@ -1,0 +1,79 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "13608e2883de9d8fab50",
+  "position": {
+    "x": 20,
+    "y": 365,
+    "z": 2000,
+    "width": 610,
+    "height": 330,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Discounts"
+                    }
+                  },
+                  "Property": "discount_band"
+                }
+              },
+              "queryRef": "Discounts.discount_band",
+              "nativeQueryRef": "discount_band",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Discounts"
+                    }
+                  },
+                  "Property": "Band Margin"
+                }
+              },
+              "queryRef": "Discounts.Band Margin",
+              "nativeQueryRef": "Band Margin",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Margin by discount band'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

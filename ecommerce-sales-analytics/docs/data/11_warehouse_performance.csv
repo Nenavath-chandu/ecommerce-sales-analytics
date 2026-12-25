@@ -1,0 +1,8 @@
+warehouse_city,completed_shipments,delayed_shipments,delay_pct,avg_transit_days
+Kolkata,6742,2942,43.64,4.1
+Ahmedabad,13159,5703,43.34,4.09
+Delhi-NCR (Gurugram),22540,9691,42.99,4.06
+Chennai,11153,4776,42.82,4.06
+Mumbai,16401,7002,42.69,4.04
+Bengaluru,6966,2968,42.61,4.08
+Hyderabad,10399,4366,41.98,4.06

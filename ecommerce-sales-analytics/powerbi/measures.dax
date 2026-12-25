@@ -1,0 +1,64 @@
+// Add each measure to its specified table.
+// Table: Monthly
+Item Sales Cr = DIVIDE(SUM(Monthly[item_sales]),10000000)
+Gross Profit Cr = DIVIDE(SUM(Monthly[gross_profit]),10000000)
+Delivered Orders = SUM(Monthly[delivered_orders])
+AOV = DIVIDE(SUM(Monthly[delivered_order_value]),SUM(Monthly[delivered_orders]))
+Gross Margin = DIVIDE(SUM(Monthly[gross_profit]),SUM(Monthly[item_sales]))
+
+// Table: CategoryYear
+Category Sales Cr = DIVIDE(SUM(CategoryYear[item_sales]),10000000)
+Category Profit Cr = DIVIDE(SUM(CategoryYear[gross_profit]),10000000)
+Category Margin = DIVIDE(SUM(CategoryYear[gross_profit]),SUM(CategoryYear[item_sales]))
+
+// Table: KPI
+Purchasers = SUM(KPI[purchasing_customers])
+Repeat Rate = DIVIDE(SUM(KPI[repeat_customers]),SUM(KPI[purchasing_customers]))
+Collections Cr = DIVIDE(SUM(KPI[net_collections]),10000000)
+Delay Rate = DIVIDE(SUM(KPI[delayed_shipments]),SUM(KPI[completed_shipments]))
+Refunds Cr = DIVIDE(SUM(KPI[refunds]),10000000)
+
+// Table: RFM
+Segment Customers = SUM(RFM[customers])
+Segment Sales Cr = DIVIDE(SUM(RFM[item_sales]),10000000)
+Segment Sales Share = DIVIDE(SUM(RFM[item_sales]),CALCULATE(SUM(RFM[item_sales]),ALL(RFM[segment])))
+
+// Table: Cohort
+Retention = DIVIDE(SUM(Cohort[active_customers]),SUM(Cohort[cohort_size]))
+
+// Table: Category
+Sales Cr = DIVIDE(SUM(Category[item_sales]),10000000)
+Profit Cr = DIVIDE(SUM(Category[gross_profit]),10000000)
+Margin = DIVIDE(SUM(Category[gross_profit]),SUM(Category[item_sales]))
+
+// Table: Discounts
+Band Margin = DIVIDE(SUM(Discounts[gross_profit]),SUM(Discounts[item_sales]))
+
+// Table: ReturnsByCategory
+Return Request Rate = DIVIDE(SUM(ReturnsByCategory[requested_return_pairs]),SUM(ReturnsByCategory[fulfilled_order_product_pairs]))
+
+// Table: Warehouses
+Warehouse Delay Rate = DIVIDE(SUM(Warehouses[delayed_shipments]),SUM(Warehouses[completed_shipments]))
+
+// Table: Shipping
+Method Delay Rate = DIVIDE(SUM(Shipping[delayed_shipments]),SUM(Shipping[completed_shipments]))
+
+// Table: Payments
+Payment Net Cr = DIVIDE(SUM(Payments[net_collections]),10000000)
+
+// Table: ReturnReasons
+Return Requests = SUM(ReturnReasons[return_records])
+
+// Table: Reviews
+Mean Rating = DIVIDE(SUM(Reviews[rating_sum]),SUM(Reviews[reviewed_orders]))
+
+// Table: DeliveryReturns
+Order Return Rate = DIVIDE(SUM(DeliveryReturns[returned_orders]),SUM(DeliveryReturns[completed_shipments]))
+
+// Table: Marketing
+ROAS = DIVIDE(SUM(Marketing[attributed_order_value]),SUM(Marketing[campaign_cost]))
+Spend Cr = DIVIDE(SUM(Marketing[campaign_cost]),10000000)
+
+// Table: Acquisition
+Acquired Purchasers = SUM(Acquisition[delivered_customers])
+Acquisition Repeat Rate = DIVIDE(SUM(Acquisition[repeat_customers]),SUM(Acquisition[delivered_customers]))

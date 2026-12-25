@@ -1,0 +1,24 @@
+{
+  "return_rate_comparison": {
+    "delayed_n": 37448,
+    "on_time_n": 49912,
+    "delayed_rate_pct": 7.736060670796838,
+    "on_time_rate_pct": 7.581343163968585,
+    "difference_pp": 0.15471750682825303,
+    "ci95_low_pp": -0.20186177847336179,
+    "ci95_high_pp": 0.5112967921298678,
+    "two_sided_p_value": 0.39446234510696293,
+    "method": "Two-proportion z test (pooled null variance); unpooled normal CI"
+  },
+  "review_rating_comparison": {
+    "delayed_reviewed_orders": 22784,
+    "on_time_reviewed_orders": 30544,
+    "delayed_mean": 3.367045587546816,
+    "on_time_mean": 3.932781124497992,
+    "difference_stars": -0.5657355369511761,
+    "ci95_low": -0.5793757539773365,
+    "ci95_high": -0.5520953199250156,
+    "method": "Order-level verified-review mean, approximate independent-sample normal CI"
+  },
+  "caveats": "Synthetic observed data; intervals and p-values are demonstrations under independence assumptions, not real-market inference. Repeated customers and selection into reviews violate or weaken assumptions; no causal claims."
+}

@@ -1,0 +1,79 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "08a6728fe829d7f07231",
+  "position": {
+    "x": 20,
+    "y": 130,
+    "z": 3000,
+    "width": 610,
+    "height": 270,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Warehouses"
+                    }
+                  },
+                  "Property": "warehouse_city"
+                }
+              },
+              "queryRef": "Warehouses.warehouse_city",
+              "nativeQueryRef": "warehouse_city",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Warehouses"
+                    }
+                  },
+                  "Property": "Warehouse Delay Rate"
+                }
+              },
+              "queryRef": "Warehouses.Warehouse Delay Rate",
+              "nativeQueryRef": "Warehouse Delay Rate",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Late delivery rate by warehouse'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

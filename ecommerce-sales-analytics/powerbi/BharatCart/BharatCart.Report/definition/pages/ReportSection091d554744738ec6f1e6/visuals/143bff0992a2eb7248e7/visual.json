@@ -1,0 +1,79 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "143bff0992a2eb7248e7",
+  "position": {
+    "x": 795,
+    "y": 125,
+    "z": 6000,
+    "width": 460,
+    "height": 575,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CategoryYear"
+                    }
+                  },
+                  "Property": "category"
+                }
+              },
+              "queryRef": "CategoryYear.category",
+              "nativeQueryRef": "category",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CategoryYear"
+                    }
+                  },
+                  "Property": "Category Sales Cr"
+                }
+              },
+              "queryRef": "CategoryYear.Category Sales Cr",
+              "nativeQueryRef": "Category Sales Cr",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Category sales'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

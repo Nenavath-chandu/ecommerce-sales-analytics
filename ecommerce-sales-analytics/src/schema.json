@@ -1,0 +1,604 @@
+{
+  "customers": {
+    "pk": "customer_id",
+    "columns": {
+      "customer_id": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(20)"
+      },
+      "customer_signup_date": {
+        "type": "date",
+        "nullable": false,
+        "sql": "DATE"
+      },
+      "gender": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(100)"
+      },
+      "age": {
+        "type": "int",
+        "nullable": true,
+        "sql": "INT UNSIGNED"
+      },
+      "age_group": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(100)"
+      },
+      "state": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(100)"
+      },
+      "city": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(100)"
+      },
+      "pincode_prefix": {
+        "type": "text",
+        "nullable": false,
+        "sql": "CHAR(3)"
+      },
+      "customer_segment": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(100)"
+      },
+      "preferred_device": {
+        "type": "text",
+        "nullable": true,
+        "sql": "VARCHAR(100)"
+      },
+      "preferred_payment_method": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(100)"
+      },
+      "acquisition_channel": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(100)"
+      },
+      "total_orders": {
+        "type": "int",
+        "nullable": false,
+        "sql": "INT UNSIGNED"
+      },
+      "total_spend": {
+        "type": "decimal",
+        "nullable": false,
+        "sql": "DECIMAL(16,2)"
+      },
+      "last_order_date": {
+        "type": "date",
+        "nullable": true,
+        "sql": "DATE"
+      },
+      "average_order_value": {
+        "type": "decimal",
+        "nullable": false,
+        "sql": "DECIMAL(16,2)"
+      },
+      "customer_status": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(100)"
+      },
+      "loyalty_tier": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(100)"
+      }
+    },
+    "foreign_keys": {}
+  },
+  "products": {
+    "pk": "product_id",
+    "columns": {
+      "product_id": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(20)"
+      },
+      "product_name": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(150)"
+      },
+      "category": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(100)"
+      },
+      "subcategory": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(100)"
+      },
+      "brand": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(100)"
+      },
+      "price": {
+        "type": "decimal",
+        "nullable": false,
+        "sql": "DECIMAL(16,2)"
+      },
+      "cost_price": {
+        "type": "decimal",
+        "nullable": false,
+        "sql": "DECIMAL(16,2)"
+      },
+      "discount_range": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(100)"
+      },
+      "rating_average": {
+        "type": "decimal",
+        "nullable": true,
+        "sql": "DECIMAL(3,2)"
+      },
+      "rating_count": {
+        "type": "int",
+        "nullable": false,
+        "sql": "INT UNSIGNED"
+      },
+      "stock_quantity": {
+        "type": "int",
+        "nullable": false,
+        "sql": "INT UNSIGNED"
+      },
+      "product_launch_date": {
+        "type": "date",
+        "nullable": false,
+        "sql": "DATE"
+      },
+      "product_type": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(100)"
+      },
+      "return_rate_baseline": {
+        "type": "decimal",
+        "nullable": false,
+        "sql": "DECIMAL(6,4)"
+      }
+    },
+    "foreign_keys": {}
+  },
+  "marketing_campaigns": {
+    "pk": "campaign_id",
+    "columns": {
+      "campaign_id": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(20)"
+      },
+      "campaign_name": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(150)"
+      },
+      "channel": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(100)"
+      },
+      "campaign_start_date": {
+        "type": "date",
+        "nullable": false,
+        "sql": "DATE"
+      },
+      "campaign_end_date": {
+        "type": "date",
+        "nullable": false,
+        "sql": "DATE"
+      },
+      "campaign_type": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(100)"
+      },
+      "target_segment": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(100)"
+      },
+      "discount_percentage": {
+        "type": "decimal",
+        "nullable": false,
+        "sql": "DECIMAL(5,2)"
+      },
+      "conversions": {
+        "type": "int",
+        "nullable": false,
+        "sql": "INT UNSIGNED"
+      },
+      "revenue_generated": {
+        "type": "decimal",
+        "nullable": false,
+        "sql": "DECIMAL(16,2)"
+      },
+      "impressions": {
+        "type": "int",
+        "nullable": false,
+        "sql": "INT UNSIGNED"
+      },
+      "clicks": {
+        "type": "int",
+        "nullable": false,
+        "sql": "INT UNSIGNED"
+      },
+      "campaign_cost": {
+        "type": "decimal",
+        "nullable": false,
+        "sql": "DECIMAL(16,2)"
+      },
+      "roi": {
+        "type": "decimal",
+        "nullable": false,
+        "sql": "DECIMAL(12,4)"
+      }
+    },
+    "foreign_keys": {}
+  },
+  "orders": {
+    "pk": "order_id",
+    "columns": {
+      "order_id": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(20)"
+      },
+      "customer_id": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(20)"
+      },
+      "order_date": {
+        "type": "date",
+        "nullable": false,
+        "sql": "DATE"
+      },
+      "order_time": {
+        "type": "time",
+        "nullable": false,
+        "sql": "TIME"
+      },
+      "order_status": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(100)"
+      },
+      "shipping_method": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(100)"
+      },
+      "delivery_city": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(100)"
+      },
+      "delivery_state": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(100)"
+      },
+      "coupon_code": {
+        "type": "text",
+        "nullable": true,
+        "sql": "VARCHAR(100)"
+      },
+      "discount_percentage": {
+        "type": "decimal",
+        "nullable": false,
+        "sql": "DECIMAL(5,2)"
+      },
+      "marketing_channel": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(100)"
+      },
+      "subtotal": {
+        "type": "decimal",
+        "nullable": false,
+        "sql": "DECIMAL(16,2)"
+      },
+      "shipping_fee": {
+        "type": "decimal",
+        "nullable": false,
+        "sql": "DECIMAL(16,2)"
+      },
+      "tax_amount": {
+        "type": "decimal",
+        "nullable": false,
+        "sql": "DECIMAL(16,2)"
+      },
+      "final_amount": {
+        "type": "decimal",
+        "nullable": false,
+        "sql": "DECIMAL(16,2)"
+      },
+      "campaign_id": {
+        "type": "text",
+        "nullable": true,
+        "sql": "VARCHAR(20)"
+      }
+    },
+    "foreign_keys": {
+      "customer_id": "customers",
+      "campaign_id": "marketing_campaigns"
+    }
+  },
+  "order_items": {
+    "pk": "order_item_id",
+    "columns": {
+      "order_item_id": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(20)"
+      },
+      "order_id": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(20)"
+      },
+      "product_id": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(20)"
+      },
+      "quantity": {
+        "type": "int",
+        "nullable": false,
+        "sql": "INT UNSIGNED"
+      },
+      "unit_price": {
+        "type": "decimal",
+        "nullable": false,
+        "sql": "DECIMAL(16,2)"
+      },
+      "discount_percentage": {
+        "type": "decimal",
+        "nullable": false,
+        "sql": "DECIMAL(5,2)"
+      },
+      "item_revenue": {
+        "type": "decimal",
+        "nullable": false,
+        "sql": "DECIMAL(16,2)"
+      },
+      "item_cost": {
+        "type": "decimal",
+        "nullable": false,
+        "sql": "DECIMAL(16,2)"
+      },
+      "profit": {
+        "type": "decimal",
+        "nullable": false,
+        "sql": "DECIMAL(16,2)"
+      }
+    },
+    "foreign_keys": {
+      "order_id": "orders",
+      "product_id": "products"
+    }
+  },
+  "payments": {
+    "pk": "payment_id",
+    "columns": {
+      "payment_id": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(20)"
+      },
+      "order_id": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(20)"
+      },
+      "payment_date": {
+        "type": "date",
+        "nullable": false,
+        "sql": "DATE"
+      },
+      "payment_method": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(100)"
+      },
+      "payment_status": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(100)"
+      },
+      "amount_paid": {
+        "type": "decimal",
+        "nullable": false,
+        "sql": "DECIMAL(16,2)"
+      },
+      "transaction_fee": {
+        "type": "decimal",
+        "nullable": false,
+        "sql": "DECIMAL(16,2)"
+      },
+      "refund_amount": {
+        "type": "decimal",
+        "nullable": false,
+        "sql": "DECIMAL(16,2)"
+      }
+    },
+    "foreign_keys": {
+      "order_id": "orders"
+    }
+  },
+  "shipments": {
+    "pk": "shipment_id",
+    "columns": {
+      "shipment_id": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(20)"
+      },
+      "order_id": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(20)"
+      },
+      "warehouse_city": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(100)"
+      },
+      "delivery_city": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(100)"
+      },
+      "shipping_method": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(100)"
+      },
+      "dispatch_date": {
+        "type": "date",
+        "nullable": false,
+        "sql": "DATE"
+      },
+      "expected_delivery_date": {
+        "type": "date",
+        "nullable": false,
+        "sql": "DATE"
+      },
+      "actual_delivery_date": {
+        "type": "date",
+        "nullable": true,
+        "sql": "DATE"
+      },
+      "delivery_days": {
+        "type": "int",
+        "nullable": true,
+        "sql": "INT UNSIGNED"
+      },
+      "delivery_status": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(100)"
+      },
+      "delayed_flag": {
+        "type": "int",
+        "nullable": false,
+        "sql": "INT UNSIGNED"
+      }
+    },
+    "foreign_keys": {
+      "order_id": "orders"
+    }
+  },
+  "returns": {
+    "pk": "return_id",
+    "columns": {
+      "return_id": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(20)"
+      },
+      "order_id": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(20)"
+      },
+      "customer_id": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(20)"
+      },
+      "product_id": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(20)"
+      },
+      "return_date": {
+        "type": "date",
+        "nullable": false,
+        "sql": "DATE"
+      },
+      "return_reason": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(100)"
+      },
+      "refund_amount": {
+        "type": "decimal",
+        "nullable": false,
+        "sql": "DECIMAL(16,2)"
+      },
+      "return_status": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(100)"
+      }
+    },
+    "foreign_keys": {
+      "order_id": "orders",
+      "customer_id": "customers",
+      "product_id": "products"
+    }
+  },
+  "customer_reviews": {
+    "pk": "review_id",
+    "columns": {
+      "review_id": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(20)"
+      },
+      "order_id": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(20)"
+      },
+      "customer_id": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(20)"
+      },
+      "product_id": {
+        "type": "text",
+        "nullable": false,
+        "sql": "VARCHAR(20)"
+      },
+      "review_date": {
+        "type": "date",
+        "nullable": false,
+        "sql": "DATE"
+      },
+      "rating": {
+        "type": "int",
+        "nullable": false,
+        "sql": "INT UNSIGNED"
+      },
+      "review_sentiment": {
+        "type": "text",
+        "nullable": true,
+        "sql": "VARCHAR(100)"
+      },
+      "verified_purchase": {
+        "type": "bool",
+        "nullable": false,
+        "sql": "BOOLEAN"
+      }
+    },
+    "foreign_keys": {
+      "order_id": "orders",
+      "customer_id": "customers",
+      "product_id": "products"
+    }
+  }
+}
